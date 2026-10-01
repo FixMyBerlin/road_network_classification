@@ -240,10 +240,22 @@ class SurfaceDatabase:
             table_name (str): which table to write to shapefile
             output_file (str): where to write the shapefile to
         """
+        pg = (
+            f'PG:dbname={self.dbname} user={self.dbuser} '
+            f'password={self.dbpassword} host={self.dbhost} port={self.dbport}'
+        )
         subprocess.run(
-            f'pgsql2shp -f "{output_file}" {self.dbname} "select * from {table_name}"',
-            shell=True,
-            executable="/bin/bash",
+            [
+                "ogr2ogr",
+                "-overwrite",
+                "-f",
+                "ESRI Shapefile",
+                str(output_file),
+                pg,
+                "-sql",
+                f"SELECT * FROM {table_name}",
+            ],
+            check=True,
         )
 
     def img_ids_from_dbtable(self, db_table):
