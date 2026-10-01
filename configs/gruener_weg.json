@@ -1,0 +1,19 @@
+{
+    "name": "gruener_weg",
+    "run": "placemark",
+    "minLon": 13.4175,
+    "minLat": 52.4685,
+    "maxLon": 13.4320,
+    "maxLat": 52.4745,
+    "osm_region": "berlin",
+    "pbf_folder": "data/osm_pbf",
+    "dbname": "surfaceai_smoke",
+    "dbhost": "localhost",
+    "dbport": 5433,
+    "segments_per_group": null,
+    "min_captured_at": "2025-03-23T00:00:00+00:00",
+    "max_images": 1500,
+    "batch_size": 4,
+    "img_size": "thumb_1024_url",
+    "hf_model_repo": "SurfaceAI/models-moved"
+}

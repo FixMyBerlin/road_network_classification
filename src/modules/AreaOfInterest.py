@@ -1,6 +1,7 @@
 import logging
 import os
 import sys
+from datetime import datetime
 from pathlib import Path
 
 import mercantile
@@ -63,6 +64,8 @@ class AreaOfInterest:
         self.min_road_length = config.get("min_road_length")
         self.segment_length = config.get("segment_length")
         self.segments_per_group = config.get("segments_per_group", None)
+        self.min_captured_at = config.get("min_captured_at", None)
+        self.max_images = config.get("max_images", None)
 
         # customizations
         self.additional_id_column = config.get("additional_id_column", None)
@@ -133,6 +136,59 @@ class AreaOfInterest:
             if len(rows) > 0:
                 db.add_rows_to_table(f"{self.name}_img_metadata", header, rows)
         db.execute_sql_query(const.SQL_ADD_GEOM_COLUMN, self.query_params)
+
+        table = f"{self.name}_img_metadata"
+        if self.min_captured_at is not None:
+            min_ts = datetime.fromisoformat(self.min_captured_at)
+            min_ms = int(min_ts.timestamp() * 1000)
+            before = db.execute_sql_query(
+                f"SELECT COUNT(*) FROM {table};",
+                is_file=False,
+                get_response=True,
+            )[0][0]
+            db.execute_sql_query(
+                f"DELETE FROM {table} WHERE captured_at < {min_ms};",
+                is_file=False,
+            )
+            after = db.execute_sql_query(
+                f"SELECT COUNT(*) FROM {table};",
+                is_file=False,
+                get_response=True,
+            )[0][0]
+            logging.info(
+                f"min_captured_at filter ({self.min_captured_at}): {before} -> {after} images"
+            )
+
+        if self.max_images is not None:
+            before = db.execute_sql_query(
+                f"SELECT COUNT(*) FROM {table};",
+                is_file=False,
+                get_response=True,
+            )[0][0]
+            if before > self.max_images:
+                db.execute_sql_query(
+                    f"""DELETE FROM {table}
+                        WHERE img_id NOT IN (
+                            SELECT img_id FROM (
+                                SELECT img_id FROM {table}
+                                ORDER BY captured_at DESC
+                                LIMIT {int(self.max_images)}
+                            ) keepers
+                        );""",
+                    is_file=False,
+                )
+                after = db.execute_sql_query(
+                    f"SELECT COUNT(*) FROM {table};",
+                    is_file=False,
+                    get_response=True,
+                )[0][0]
+                logging.info(
+                    f"max_images cap ({self.max_images}): {before} -> {after} images"
+                )
+            else:
+                logging.info(
+                    f"max_images cap ({self.max_images}): {before} images (no trim needed)"
+                )
 
     def classify_images(self, mi, db, md):
         img_ids = db.img_ids_from_dbtable(f"{self.name}_img_metadata")

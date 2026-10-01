@@ -1,0 +1,19 @@
+{
+    "name": "smoke_block",
+    "run": "overnight",
+    "minLon": 13.418,
+    "minLat": 52.469,
+    "maxLon": 13.436,
+    "maxLat": 52.481,
+    "osm_region": "berlin",
+    "pbf_folder": "data/osm_pbf",
+    "dbname": "surfaceai_smoke",
+    "dbhost": "localhost",
+    "dbport": 5433,
+    "segments_per_group": null,
+    "min_captured_at": "2025-03-23T00:00:00+00:00",
+    "max_images": 2000,
+    "batch_size": 4,
+    "img_size": "thumb_1024_url",
+    "hf_model_repo": "SurfaceAI/models-moved"
+}

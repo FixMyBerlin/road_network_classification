@@ -12,6 +12,21 @@ from modules import Models as md
 from modules import SurfaceDatabase as sd
 
 
+def _load_dotenv(env_path: Path) -> None:
+    """Load KEY=VALUE pairs from a .env file into os.environ (no new dependency)."""
+    if not env_path.is_file():
+        return
+    for line in env_path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        key = key.strip()
+        value = value.strip().strip('"').strip("'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
 def run_pipeline(args, root_path):
     cg, credentials = get_config(args.configfile, root_path)
     db, aoi, mi, md = setup_pipeline(cg, credentials)
@@ -89,6 +104,10 @@ def get_config(configfile, root_path):
     with open(credentials_path, "r") as cred_file:
         credentials = json.load(cred_file)
 
+    mapillary_token = os.environ.get("MAPILLARY_ACCESS_TOKEN")
+    if mapillary_token:
+        credentials["mapillary_token"] = mapillary_token
+
     return cg, credentials
 
 
@@ -165,6 +184,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     root_path = Path(os.path.abspath(__file__)).parent.parent
+    _load_dotenv(root_path / ".env")
 
     run_pipeline(args, root_path)
 
