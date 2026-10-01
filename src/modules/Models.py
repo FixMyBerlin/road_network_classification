@@ -19,9 +19,12 @@ import constants as const
 class ModelInterface:
     def __init__(self, config):
         # TODO: doc string
-        self.device = torch.device(
-            f"cuda:{config.get('gpu_kernel')}" if torch.cuda.is_available() else "cpu"
-        )
+        if torch.cuda.is_available():
+            self.device = torch.device(f"cuda:{config.get('gpu_kernel')}")
+        elif torch.backends.mps.is_available():
+            self.device = torch.device("mps")
+        else:
+            self.device = torch.device("cpu")
         normalization = (const.NORM_MEAN, const.NORM_SD)
         # TODO: config is changed by transform['normalize'] = normalization
         transform = config.get("transform_surface")
@@ -115,7 +118,9 @@ class ModelInterface:
                 repo_id=self.hf_model_repo, filename=model, local_dir=self.model_root
             )
             print(f"Model file downloaded to {model_path_new}.")
-        model_state = torch.load(model_path, map_location=self.device)
+        model_state = torch.load(
+            model_path, map_location=self.device, weights_only=False
+        )
         model_name = model_state["model_name"]
         is_regression = model_state["is_regression"]
         class_to_idx = model_state["class_to_idx"]
