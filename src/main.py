@@ -83,7 +83,9 @@ def run_pipeline(args, root_path):
     db.execute_sql_query(str(const.SQL_AGGREGATE_ON_ROADS).format(2), aoi.query_params)
     db.execute_sql_query(str(const.SQL_AGGREGATE_ON_ROADS).format(3), aoi.query_params)
 
-    results_to_files(aoi, db, args.export_results, args.export_img_predictions)
+    results_to_files(
+        aoi, db, args.export_results, args.export_img_predictions, root_path
+    )
 
 
 def get_config(configfile, root_path):
@@ -144,7 +146,13 @@ def setup_pipeline(cg, credentials):
     return surface_database, area_of_interest, mapillary_interface, model_interface
 
 
-def results_to_files(area_of_interest, surface_database, export_results, export_img_predictions):
+def results_to_files(
+    area_of_interest,
+    surface_database,
+    export_results,
+    export_img_predictions,
+    root_path,
+):
     # write results to shapefile
     if export_results or export_img_predictions:
         output_folder = root_path / "data" / "output"
@@ -154,13 +162,19 @@ def results_to_files(area_of_interest, surface_database, export_results, export_
     if export_results:
         output_file = output_folder / f"{area_of_interest.name}{run}_surfaceai.shp"
         logging.info(f"Write results to {output_file}.")
-        area_of_interest.road_network_to_shapefile(surface_database, output_file, with_osm_groundtruth=False)
+        area_of_interest.road_network_to_shapefile(
+            surface_database, output_file, with_osm_groundtruth=False
+        )
+        geojson_file = output_folder / f"{area_of_interest.name}{run}_placemark.geojson"
+        logging.info(f"Write Placemark GeoJSON to {geojson_file}.")
+        area_of_interest.road_network_to_geojson(surface_database, geojson_file)
 
     if export_img_predictions:
-        output_file = output_folder / f"{area_of_interest.name}{run}_img_predictions.shp"
+        output_file = (
+            output_folder / f"{area_of_interest.name}{run}_img_predictions.shp"
+        )
         logging.info(f"Write image predictions to {output_file}.")
         area_of_interest.imgs_to_shapefile(surface_database, output_file)
-
 
 
 if __name__ == "__main__":
@@ -168,18 +182,34 @@ if __name__ == "__main__":
 
     # load config
     parser = argparse.ArgumentParser(prog="surfaceAI")
-    parser.add_argument("-c", "--configfile", help="Name of the configuration file in the configs folder. Default. Required argument.")
     parser.add_argument(
-        "--recreate_roads", action=argparse.BooleanOptionalAction, default=False, help="If False, omit preprocessing or road segments if already present in database (to save time given multiple runs on the same area of interest)."
+        "-c",
+        "--configfile",
+        help="Name of the configuration file in the configs folder. Default. Required argument.",
     )
     parser.add_argument(
-        "--query_images", action=argparse.BooleanOptionalAction, default=True, help="If False, skip classification of newly queried images and only use existing image classifications in database."
+        "--recreate_roads",
+        action=argparse.BooleanOptionalAction,
+        default=False,
+        help="If False, omit preprocessing or road segments if already present in database (to save time given multiple runs on the same area of interest).",
     )
     parser.add_argument(
-        "--export_results", action=argparse.BooleanOptionalAction, default=True, help="Export results to Shapefile"
+        "--query_images",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="If False, skip classification of newly queried images and only use existing image classifications in database.",
     )
     parser.add_argument(
-        "--export_img_predictions", action=argparse.BooleanOptionalAction, default=False, help="Export single image predictions to Shapefile"
+        "--export_results",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Export results to Shapefile",
+    )
+    parser.add_argument(
+        "--export_img_predictions",
+        action=argparse.BooleanOptionalAction,
+        default=False,
+        help="Export single image predictions to Shapefile",
     )
     args = parser.parse_args()
 

@@ -1,3 +1,4 @@
+import json
 import logging
 import os
 import sys
@@ -13,6 +14,13 @@ sys.path.append(str(src_dir))
 from tqdm import tqdm
 
 import constants as const
+from modules.line_images import (
+    mapillary_url,
+    pick_line_images,
+    smoothness_from_quality,
+    smoothness_match,
+    surface_match,
+)
 
 
 class AreaOfInterest:
@@ -280,3 +288,122 @@ class AreaOfInterest:
         db.execute_sql_query(query, is_file=False)
         db.table_to_shapefile("temp_rn", output_path)
         db.execute_sql_query("DROP TABLE temp_rn;", is_file=False)
+
+    def road_network_to_geojson(self, db, output_path):
+        """GeoJSON for Placemark: predicted lines, OSM tags, and photos along the line."""
+        db.execute_sql_query(const.SQL_CLEAN_SURFACE, self.query_params)
+        name = self.name
+        lines = db.execute_sql_query(
+            f"""
+            SELECT gp.id, gp.part_id, gp.group_num, gp.type_pred, gp.conf_score,
+                   gp.quali_pred, gp.n_imgs, gp.min_date, gp.max_date, gp.road_type,
+                   ST_AsGeoJSON(gp.geometry) AS geojson,
+                   ST_Length(ST_LineMerge(ST_Transform(gp.geometry, 3035))) AS length_m,
+                   ws.highway, ws.surface AS osm_surface, ws.smoothness AS osm_smoothness,
+                   ws.surface_clean AS osm_surface_clean,
+                   ways.tags->'name' AS osm_name,
+                   ways.tstamp AS osm_tstamp
+            FROM {name}_group_predictions gp
+            JOIN {name}_way_selection ws ON gp.id = ws.id
+            LEFT JOIN ways ON ways.id = gp.id
+            WHERE gp.type_pred IS NOT NULL
+            """,
+            is_file=False,
+            get_response=True,
+        )
+        images = db.execute_sql_query(
+            f"""
+            SELECT s.way_id, s.part_id, s.group_num, s.img_id, s.captured_at,
+                   s.type_pred, s.quality_pred,
+                   ST_LineLocatePoint(
+                       ST_LineMerge(ST_Transform(gp.geometry, 3035)),
+                       ST_ClosestPoint(ST_LineMerge(ST_Transform(gp.geometry, 3035)), s.geom)
+                   ) AS frac
+            FROM {name}_img_selection s
+            JOIN {name}_group_predictions gp
+              ON gp.id = s.way_id AND gp.part_id = s.part_id AND gp.group_num = s.group_num
+            WHERE gp.type_pred IS NOT NULL
+              AND s.type_pred = gp.type_pred
+              AND s.geom IS NOT NULL
+              AND GeometryType(ST_LineMerge(ST_Transform(gp.geometry, 3035))) = 'LINESTRING'
+            """,
+            is_file=False,
+            get_response=True,
+        )
+        by_line = {}
+        for img in images:
+            if img["frac"] is None:
+                continue
+            key = (img["way_id"], img["part_id"], img["group_num"])
+            by_line.setdefault(key, []).append(
+                {
+                    "img_id": img["img_id"],
+                    "frac": float(img["frac"]),
+                    "captured_at": img["captured_at"],
+                    "quality_pred": img["quality_pred"],
+                }
+            )
+
+        features = []
+        for line in lines:
+            key = (line["id"], line["part_id"], line["group_num"])
+            pred_smooth = smoothness_from_quality(line["quali_pred"])
+            props = {
+                "name": f"way/{line['id']} {line['road_type'] or ''}".strip(),
+                "osm_id": f"way/{line['id']}",
+                "part_id": line["part_id"],
+                "road_type": line["road_type"],
+                "highway": line["highway"],
+                "osm_name": line["osm_name"],
+                "pred_surface": line["type_pred"],
+                "pred_smoothness": pred_smooth,
+                "quali_pred": None if line["quali_pred"] is None else round(float(line["quali_pred"]), 3),
+                "conf_score": None if line["conf_score"] is None else round(float(line["conf_score"]), 3),
+                "n_imgs": None if line["n_imgs"] is None else int(line["n_imgs"]),
+                "min_date": _iso(line["min_date"]),
+                "max_date": _iso(line["max_date"]),
+                "osm_surface": line["osm_surface"],
+                "osm_surface_class": line["osm_surface_clean"],
+                "osm_smoothness": line["osm_smoothness"],
+                "osm_tstamp": _iso(line["osm_tstamp"]),
+                "surface_match": surface_match(
+                    line["type_pred"], line["osm_surface"], line["osm_surface_clean"]
+                ),
+                "smoothness_match": smoothness_match(pred_smooth, line["osm_smoothness"]),
+                "length_m": None if line["length_m"] is None else round(float(line["length_m"]), 1),
+            }
+            picks = pick_line_images(by_line.get(key, []), line["length_m"])
+            urls = []
+            for label, img in picks:
+                props[f"img_{label}"] = str(img["img_id"])
+                props[f"img_{label}_url"] = mapillary_url(img["img_id"])
+                urls.append(f"{label}% {mapillary_url(img['img_id'])}")
+            props["img_ids"] = ", ".join(str(img["img_id"]) for _, img in picks)
+            props["description"] = (
+                f"pred {line['type_pred']} / {pred_smooth} "
+                f"(OSM {line['osm_surface'] or '—'} / {line['osm_smoothness'] or '—'}, "
+                f"surface {props['surface_match']}, smoothness {props['smoothness_match']})\n"
+                + "\n".join(urls)
+            )
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"way/{line['id']}/{line['part_id']}",
+                    "properties": props,
+                    "geometry": json.loads(line["geojson"]),
+                }
+            )
+
+        collection = {"type": "FeatureCollection", "features": features}
+        output_path = Path(output_path)
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        output_path.write_text(json.dumps(collection, ensure_ascii=False, indent=2))
+        logging.info(f"Wrote {len(features)} lines to {output_path}.")
+
+
+def _iso(value):
+    if value is None:
+        return None
+    if hasattr(value, "isoformat"):
+        return value.isoformat()
+    return str(value)
