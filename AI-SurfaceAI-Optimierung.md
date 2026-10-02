@@ -106,3 +106,73 @@ Die bestehende Smoke-Box (`configs/smoke_block.json`, `configs/gruener_weg.json`
 - Schwelle auf `conf_score`, zusätzlich zu den drei harten Aggregationsregeln.
 - Ob links und rechts dieselbe Art sind oder getrennte Ziele bleiben. Heute sind sie getrennte Partitionen. Für „eine hochwertige Bewertung pro Art“ reicht oft eine Seite; für einen vollständigen Datensatz sind es zwei Ziele.
 - Straßen ohne TILDA-Radinfrastruktur bleiben für einen späteren Schritt. Dort gilt die Gehweg-Annahme dieses ersten Schritts nicht.
+
+## Stand der Umsetzung und erster Test (2026-10-02)
+
+Umgesetzt sind Schritt 0 bis 3 als Config-Schalter. `tilda_scope_path` beschränkt den Lauf auf TILDA-Linien und setzt die erwarteten Arten (CSV aus `scripts/export_tilda_scope.py`, braucht `TILDA_API_KEY` in `.env`). `selection: "thin"` wählt die Fotos in Durchgängen (`src/sql/thin_select_initial.sql`, `src/sql/thin_select_gaps.sql`). `classification_cache` teilt Klassifikationen zwischen Läufen in derselben Datenbank. `--dry_run` zählt nur, was der erste Durchgang laden würde. Jeder Lauf schreibt `data/output/<name>_<run>_run_stats.json`; `scripts/compare_runs.sh` vergleicht zwei Läufe.
+
+Regeln, die beim Bauen dazukamen:
+
+- Linien, die laut Metadaten nie bewertbar sind (weniger als drei Fotos oder weniger als zwei Drittel der Teilstücke mit Foto), werden gar nicht geladen.
+- Eine Fotostrecke, die auf einer Linie nach drei klassifizierten Fotos die gesuchte Art nie gezeigt hat, liefert für diese Art keine weiteren Kandidaten.
+- Eine Art gilt erst als erledigt, wenn die Bewertung auf mindestens sechs Fotos beruht und `conf_score` mindestens 0,6 ist (`thin_min_imgs`, `thin_min_conf`). Darunter wird weiter nachgezogen, solange Kandidaten da sind.
+- Der Nachzug endet für eine Art, sobald zwei Drittel der Teilstücke nicht mehr erreichbar sind. Spätere Durchgänge nehmen mehr Fotos pro Teilstück (1, 1, 2, 4), damit das Ende weniger Durchgänge braucht. Standard sind höchstens zehn Durchgänge.
+- `min_quality_score` verwirft Fotos mit niedrigem Mapillary-`quality_score`, bevor das Bild geladen wird (Standard: aus).
+
+TILDA-Kategorien: `cyclewayOnHighway_*` wird als `bike_lane` erwartet. `sharedBusLane*` und `cyclewayOnHighwayBetweenLanes` halten die Linie im Raum, erzeugen aber keine eigene Art, weil sie wie Fahrbahn aussehen. `crossing` und `cyclewayLink` fallen weg, `needsClarification` bleibt.
+
+**Neukölln, nur Metadaten** (`configs/neukoelln_thin.json`, `--dry_run`): 509.464 Nicht-Panorama-Fotos in der Box, 239.208 davon an 1.505 TILDA-Linien. Der erste Durchgang wählt 5.169 Fotos (2,2 %).
+
+**Testausschnitt** (`configs/nk_thin.json` gegen `configs/nk_full.json`, 13.424–13.434 E, 52.475–52.482 N, 89 Linien, 113 erwartete Bewertungen, 5.350 zugeordnete Fotos):
+
+| | alle Fotos | dünn, 10 Durchgänge |
+| --- | --- | --- |
+| Fotos geladen | 5.350 | 1.867 (35 %) |
+| Bewertungen | 83 | 83 |
+| gleicher Belag wie „alle Fotos“ | – | 82 von 83 |
+| mittlere Abweichung Qualität | – | 0,07 |
+| Fotos je Bewertung | 39 | 14 |
+
+Ohne die Mindestzahl Fotos waren es 1.201 Fotos (22 %) für 81 Bewertungen. Die eine Abweichung im Belag ist eine 39 m lange Fahrbahn, deren Fotos zwischen Asphalt und Beton schwanken; sie steht mit `conf_score` 0,33 im Ergebnis.
+
+## Weitere Befunde
+
+**Position.** Die Kacheln liefern die Original-GPS-Position, dieselbe Quelle wie iD. Die berechnete Position (`computed_geometry`) gibt es nur über die Graph-API. In 60 Stichproben lag sie im Median 3,7 m daneben, bei 38 % mehr als 5 m, bei 17 % mehr als 10 m. Bei 10 m Fangradius und 2 bis 5 m Abstand zwischen den Arten ist das relevant. Noch nicht umgestellt.
+
+**Bildqualität.** `quality_score` (0 bis 1) kommt aus der Graph-API, auch gebündelt für 50 Ids pro Anfrage. In 400 Stichproben lagen 5 % unter 0,5; die niedrigsten waren unterbelichtet, verwackelt, Regen auf der Scheibe oder verdeckt.
+
+**360°-Fotos.** Die Pipeline verwirft sie. In Neukölln sind es 124.148 Fotos, 56.349 davon an TILDA-Linien (zum Vergleich: 239.208 normale Fotos), überwiegend aus 2023 bis 2026. `src/modules/pano.py` schneidet normale Ansichten heraus; noch nicht im Ablauf angeschlossen. Getestet an 70 Fotos:
+
+- Blick entlang der Linie, vorwärts und rückwärts: funktioniert. An Linien mit Radfahrstreifen sagt das Modell in 11 bzw. 13 von 16 Fällen `bike_lane`. Das rohe 360°-Foto wird meist als „keine Straße“ erkannt.
+- Die Bildmitte ist nicht die Fahrtrichtung: nur bei 43 von 70 Fotos liegt sie innerhalb von 20° zur Linie. Der Kachel-Kompass ist bei 360°-Fotos oft 0. Die Blickrichtung kommt deshalb aus `computed_compass_angle` (Graph-API) und der Richtung der Linie.
+- Blick zur Seite (45° und 90°, nach unten geneigt): Das Straßentyp-Modell erkennt diese Ansichten nicht, an Linien mit Hochbordradweg rechts 40 von 52 mal `other`.
+- Blick gezielt auf die Fläche, die Mapillary als Gehweg oder Radweg erkannt hat: Der Ausschnitt zeigt den Belag gut, das Straßentyp-Modell sagt trotzdem 25 von 36 mal `other`. Das Belag-Modell liefert auf diesen Ausschnitten plausible Werte, das ist aber nicht gemessen.
+
+**Mapillary-Erkennungen.** `/{image_id}/detections` liefert pro Foto Flächen mit Klasse, darunter `construction--flat--sidewalk`, `construction--flat--bike-lane`, `construction--barrier--curb`, `construction--flat--road` und Verkehrszeichen. 38 von 40 getesteten 360°-Fotos hatten diese Flächen, im Median 78 KB pro Foto. Hochbordradwege laufen dort fast immer unter `sidewalk` (nur 2 von 36 als `bike-lane`). Der Bordstein trennt also Fahrbahn und Seitenraum, aber nicht Radweg und Gehweg.
+
+**Kacheln oder API für die Fotosuche.** Die Bildsuche der API nach Bounding Box hat keine Seiten und liefert unvollständige Antworten, auch unter dem Limit von 2.000: für eine 500-m-Box ab 2024 kamen 1.551 von 2.165 Fotos, ab 2026 590 von 623. „Box vierteln, bis weniger als 2.000 kommen“ hört deshalb zu früh auf; im Testausschnitt ab 2024 fehlten danach 477 von 5.177 Fotos. Die Kacheln bleiben die Quelle für die Suche. Das Alter steht in den Kacheln und lässt sich lokal filtern. Die API ergänzt per Id (50 pro Anfrage) `quality_score`, berechnete Position und Kompass.
+
+**Fotos der Nachbarlinie.** Nicht umgesetzt, siehe oben. Mit der berechneten Position dürfte ein Teil dieses Problems verschwinden.
+
+## 360°-Fotos, berechnete Position und Bildqualität im Ablauf (2026-10-02)
+
+Drei Config-Schalter, in `nk_thin`, `nk_full` und `neukoelln_thin` eingeschaltet:
+
+- `use_pano`: 360°-Fotos bleiben drin. Beim Laden entstehen zwei Ansichten entlang der Linie (vorwärts, rückwärts); klassifiziert werden beide, gespeichert wird die, in der das Modell eine Straße oder einen Weg sieht, sonst die sicherere.
+- `use_computed_position`: Fotos werden mit der berechneten Position an die Linien gehängt. Dafür holt der Lauf nach einer ersten, 15 m weiteren Zuordnung die Details per Id von der API (`img_details_cache`, über Läufe geteilt).
+- `min_quality_score` (hier 0,4): Fotos darunter fallen vor der Auswahl weg.
+
+Kachel- und API-Anfragen werden bei Serverfehlern bis zu dreimal wiederholt.
+
+Testausschnitt, jeweils alle Fotos klassifiziert:
+
+| | vorher | mit 360°, berechneter Position, Qualitätsfilter |
+| --- | --- | --- |
+| Fotos an den Linien | 5.350 | 7.619, davon 2.375 360°-Fotos |
+| wegen Qualität entfernt | – | 204 |
+| Bewertungen (von 113 erwartet) | 83 | 95 |
+| neuestes Foto der Bewertung aus 2026 | 12 | 71 |
+
+15 Bewertungen kamen dazu, 3 fielen weg; von 80 gemeinsamen haben 78 denselben Belag. Die Details für 9.282 Fotos kamen in etwa einer Minute.
+
+Dünne Auswahl mit denselben Schaltern: 2.006 Fotos (26 %) für 92 Bewertungen, 90 davon mit demselben Belag wie „alle Fotos“. Die zwei Abweichungen sind eigenständige Radwege, die dünn aus 6 und 8 Fotos als Pflaster bewertet werden, mit allen 263 und 309 Fotos als Asphalt. Sechs Fotos als Mindestzahl reichen dort nicht.
