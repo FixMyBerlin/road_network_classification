@@ -1,0 +1,23 @@
+{
+    "name": "nk_full",
+    "run": "compare",
+    "minLon": 13.424,
+    "minLat": 52.475,
+    "maxLon": 13.434,
+    "maxLat": 52.482,
+    "osm_region": "berlin",
+    "pbf_folder": "data/osm_pbf",
+    "dbname": "surfaceai_smoke",
+    "dbhost": "localhost",
+    "dbport": 5433,
+    "segments_per_group": null,
+    "tilda_scope_path": "data/tilda/neukoelln.csv",
+    "selection": "all",
+    "classification_cache": true,
+    "use_pano": true,
+    "use_computed_position": true,
+    "min_quality_score": 0.4,
+    "batch_size": 16,
+    "img_size": "thumb_1024_url",
+    "hf_model_repo": "SurfaceAI/models-moved"
+}
