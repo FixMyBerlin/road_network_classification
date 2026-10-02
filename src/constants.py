@@ -20,6 +20,12 @@ SQL_AGGREGATE_ON_ROADS = SQL_FOLDER / "aggregation_alg{}.sql"
 SQL_SEPARATE_ROAD_TYPES = SQL_FOLDER / "separate_road_types.sql"
 SQL_SEPARATE_NULL_ROAD_TYPES = SQL_FOLDER / "separate_null_road_types.sql"
 SQL_CLEAN_SURFACE = SQL_FOLDER / "clean_surface.sql"
+SQL_TILDA_SCOPE_WAYS = SQL_FOLDER / "tilda_scope_ways.sql"
+SQL_SEPARATE_ROAD_TYPES_TILDA = SQL_FOLDER / "separate_road_types_tilda.sql"
+SQL_THIN_SELECT_INITIAL = SQL_FOLDER / "thin_select_initial.sql"
+SQL_THIN_SELECT_GAPS = SQL_FOLDER / "thin_select_gaps.sql"
+SQL_ENRICH_IMG_METADATA = SQL_FOLDER / "enrich_img_metadata.sql"
+SQL_PANO_VIEW_ANGLES = SQL_FOLDER / "pano_view_angles.sql"
 
 # Mapilary settings
 MAPILLARY_TILE_URL = "https://tiles.mapillary.com/maps/vtp/{}/2/{}/{}/{}"

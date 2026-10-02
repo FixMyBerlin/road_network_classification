@@ -8,5 +8,7 @@ CREATE TABLE {name}_img_metadata (
     is_pano bool,
     creator_id VARCHAR,
     lon double precision,
-    lat double precision
+    lat double precision,
+    quality_score double precision,
+    computed_compass_angle double precision
 );

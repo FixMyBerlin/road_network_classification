@@ -19,6 +19,11 @@ sys.path.append(str(src_dir))
 import constants as const
 
 
+SERVER_ERROR_RETRIES = 3
+DETAIL_FIELDS = "id,quality_score,computed_geometry,computed_compass_angle"
+DETAIL_BATCH_SIZE = 50
+
+
 class MapillaryInterface:
     """Interface for Mapillary API to query image metadata and download images."""
 
@@ -35,6 +40,7 @@ class MapillaryInterface:
         self.token = mapillary_token
         self.parallel = parallel
         self.parallel_batch_size = parallel_batch_size
+        self.bytes_downloaded = 0
 
     def query_mapillary(
         self, request_url, request_params, request_timeout=10, max_retries=10
@@ -47,12 +53,18 @@ class MapillaryInterface:
                     params=request_params,
                     timeout=request_timeout,
                 )
+                if response.status_code >= 500 and retries < SERVER_ERROR_RETRIES:
+                    # Mapillary answers sporadically with 500; a second try usually works
+                    retries += 1
+                    time.sleep(2 * retries)
+                    continue
                 if response.status_code != 200:
                     logging.info(response.status_code)
                     logging.info(response.reason)
                     # logging.info(f"image_id: {img_id}")
                     return None
                 else:
+                    self.bytes_downloaded += len(response.content)
                     return response
             except ConnectTimeout:
                 retries += 1
@@ -138,6 +150,55 @@ class MapillaryInterface:
             except Exception as e:
                 logging.warning(f"Invalid response for image {img_id} with error:\n{e}")
         return None
+
+    def _query_img_details_batch(self, img_ids):
+        response = self.query_mapillary(
+            const.MAPILLARY_GRAPH_URL.format(""),
+            {
+                "ids": ",".join(str(img_id) for img_id in img_ids),
+                "fields": DETAIL_FIELDS,
+                "access_token": self.token,
+            },
+            request_timeout=60,
+        )
+        if response is None:
+            return []
+        rows = []
+        for img_id, data in response.json().items():
+            lon, lat = (data.get("computed_geometry") or {}).get(
+                "coordinates", (None, None)
+            )
+            rows.append(
+                [
+                    img_id,
+                    data.get("quality_score"),
+                    lon,
+                    lat,
+                    data.get("computed_compass_angle"),
+                ]
+            )
+        return rows
+
+    def query_img_details(self, img_ids):
+        """Quality score, processed position and processed compass angle, which the tiles lack.
+
+        Returns:
+            tuple(list, list(list)): header and one row per image that Mapillary answered for.
+        """
+        header = ["img_id", "quality_score", "lon", "lat", "computed_compass_angle"]
+        batches = [
+            img_ids[i : i + DETAIL_BATCH_SIZE]
+            for i in range(0, len(img_ids), DETAIL_BATCH_SIZE)
+        ]
+        rows = []
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+            for batch_rows in tqdm(
+                executor.map(self._query_img_details_batch, batches),
+                total=len(batches),
+                desc=f"Query details of {len(img_ids)} images",
+            ):
+                rows.extend(batch_rows)
+        return header, rows
 
     def query_imgs(self, img_ids, img_size):
         """Query img content urls for given Mapillary img ids

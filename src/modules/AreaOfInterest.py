@@ -1,3 +1,4 @@
+import csv
 import json
 import logging
 import os
@@ -14,6 +15,7 @@ sys.path.append(str(src_dir))
 from tqdm import tqdm
 
 import constants as const
+from modules.pano import is_equirectangular, perspective_view
 from modules.line_images import (
     mapillary_url,
     pick_line_images,
@@ -21,6 +23,20 @@ from modules.line_images import (
     smoothness_match,
     surface_match,
 )
+
+
+# classifications shared by all areas of interest in one database
+CACHE_TABLE = "img_classifications_cache"
+# Mapillary API details shared by all areas of interest in one database
+DETAILS_TABLE = "img_details_cache"
+# views cut from 360° photos look slightly down, like a regular street-level photo
+PANO_PITCH = -10
+
+
+def _view_rank(model_output):
+    """Prefer a view in which the model sees a road, path or way, then the more certain one."""
+    road_type_pred, road_type_prob = model_output[0], model_output[1]
+    return (str(road_type_pred).startswith("1_"), road_type_prob)
 
 
 class AreaOfInterest:
@@ -74,6 +90,29 @@ class AreaOfInterest:
         self.segments_per_group = config.get("segments_per_group", None)
         self.min_captured_at = config.get("min_captured_at", None)
         self.max_images = config.get("max_images", None)
+
+        # image selection: "all" classifies every matched image, "thin" samples per subsegment
+        self.selection = config.get("selection", "all")
+        self.tilda_scope_path = config.get("tilda_scope_path", None)
+        self.recency_months = config.get("recency_months", 24)
+        self.thin_max_passes = config.get("thin_max_passes", 10)
+        self.thin_seq_giveup = config.get("thin_seq_giveup", 3)
+        # a rating counts as done only with this many images and this confidence score
+        self.thin_min_imgs = config.get("thin_min_imgs", 6)
+        self.thin_min_conf = config.get("thin_min_conf", 0.6)
+        self.classification_cache = config.get("classification_cache", False)
+
+        # details from the Mapillary API for the images near the lines
+        self.use_computed_position = config.get("use_computed_position", False)
+        self.min_quality_score = config.get("min_quality_score", None)
+        # how far the processed position may pull an image towards a line
+        self.position_margin = config.get("position_margin", 15)
+        self.pano_img_size = config.get("pano_img_size", "thumb_2048_url")
+        self.needs_img_details = (
+            self.use_computed_position
+            or self.min_quality_score is not None
+            or self.use_pano
+        )
 
         # customizations
         self.additional_id_column = config.get("additional_id_column", None)
@@ -198,8 +237,146 @@ class AreaOfInterest:
                     f"max_images cap ({self.max_images}): {before} images (no trim needed)"
                 )
 
-    def classify_images(self, mi, db, md):
-        img_ids = db.img_ids_from_dbtable(f"{self.name}_img_metadata")
+    def load_tilda_scope(self, db, root_path):
+        """Load the TILDA bike infrastructure (way_id, side, kind) that limits the run."""
+        table = f"{self.name}_tilda_scope"
+        db.execute_sql_query(
+            f"""DROP TABLE IF EXISTS {table};
+                CREATE TABLE {table} (way_id BIGINT, side VARCHAR, kind VARCHAR);""",
+            is_file=False,
+        )
+        with open(Path(root_path) / self.tilda_scope_path, newline="") as scope_file:
+            rows = [
+                (row["way_id"], row["side"], row["kind"])
+                for row in csv.DictReader(scope_file)
+            ]
+        db.add_rows_to_table(table, ["way_id", "side", "kind"], rows)
+        db.execute_sql_query(f"CREATE INDEX ON {table} (way_id);", is_file=False)
+        logging.info(f"TILDA scope: {len(rows)} bike infrastructure rows")
+
+    def enrich_img_metadata(self, mi, db):
+        """Add quality score, processed position and processed compass angle from the Mapillary API.
+
+        Returns the number of images removed for low quality.
+        """
+        db.execute_sql_query(
+            f"""CREATE TABLE IF NOT EXISTS {DETAILS_TABLE} (
+                    img_id VARCHAR PRIMARY KEY, quality_score double precision,
+                    lon double precision, lat double precision,
+                    computed_compass_angle double precision);""",
+            is_file=False,
+        )
+        img_ids = set(db.img_ids_from_dbtable(f"{self.name}_img_metadata"))
+        missing = list(img_ids - set(db.img_ids_from_dbtable(DETAILS_TABLE)))
+        logging.info(f"image details: {len(img_ids) - len(missing)} known, {len(missing)} to query")
+        if missing:
+            header, rows = mi.query_img_details(missing)
+            db.add_rows_to_table(DETAILS_TABLE, header, rows)
+        before = len(img_ids)
+        db.execute_sql_query(
+            const.SQL_ENRICH_IMG_METADATA,
+            {
+                **self.query_params,
+                "use_computed_position": "TRUE" if self.use_computed_position else "FALSE",
+                # without a threshold nothing is below it
+                "min_quality_score": float(self.min_quality_score or 0),
+            },
+        )
+        after = len(db.img_ids_from_dbtable(f"{self.name}_img_metadata"))
+        return before - after
+
+    def _pano_view_angles(self, db):
+        """For each 360° photo the yaw of the views along and against its line."""
+        if not self.use_pano:
+            return {}
+        rows = db.execute_sql_query(
+            const.SQL_PANO_VIEW_ANGLES, self.query_params, get_response=True
+        )
+        angles = {}
+        for row in rows:
+            if row["computed_compass_angle"] is None or row["line_azimuth"] is None:
+                continue  # unknown where the photo looks; it can not be cut
+            along = row["line_azimuth"] - row["computed_compass_angle"]
+            angles[row["img_id"]] = (along, along + 180)
+        return angles
+
+    def _download_batch(self, mi, img_ids, pano_angles):
+        """Download one batch. Returns (img_id, views) pairs; 360° photos give two views."""
+        regular = [img_id for img_id in img_ids if img_id not in pano_angles]
+        panos = [img_id for img_id in img_ids if img_id in pano_angles]
+        downloaded = []
+        if regular:
+            for img_id, img in zip(regular, mi.query_imgs(regular, self.img_size)):
+                if img is not None:
+                    downloaded.append((img_id, [img]))
+        if panos:
+            for img_id, img in zip(panos, mi.query_imgs(panos, self.pano_img_size)):
+                if img is None or not is_equirectangular(img):
+                    continue
+                views = [
+                    perspective_view(img, yaw, pitch_deg=PANO_PITCH)
+                    for yaw in pano_angles[img_id]
+                ]
+                downloaded.append((img_id, views))
+        return downloaded
+
+    def thin_select(self, db, thin_pass):
+        """Choose the images of one thin pass. Returns the ids that were added."""
+        params = {
+            **self.query_params,
+            "thin_pass": thin_pass,
+            "recency_months": int(self.recency_months),
+            "thin_seq_giveup": int(self.thin_seq_giveup),
+            "thin_min_imgs": int(self.thin_min_imgs),
+            # photos per subsegment: 1, 1, 2, 4, 4, ... so the tail needs fewer passes
+            "thin_quota": min(2 ** max(thin_pass - 2, 0), 4),
+            "thin_min_conf": float(self.thin_min_conf),
+        }
+        query = (
+            const.SQL_THIN_SELECT_INITIAL if thin_pass == 1 else const.SQL_THIN_SELECT_GAPS
+        )
+        db.execute_sql_query(query, params)
+        rows = db.execute_sql_query(
+            f"SELECT img_id FROM {self.name}_img_download WHERE pass = {int(thin_pass)};",
+            is_file=False,
+            get_response=True,
+        )
+        return [row[0] for row in rows]
+
+    def _classifications_from_cache(self, db, img_ids):
+        """Copy classifications of earlier runs into this run. Returns the ids that were found."""
+        table = f"{self.name}_img_classifications"
+        db.execute_sql_query(
+            f"CREATE TABLE IF NOT EXISTS {CACHE_TABLE} (LIKE {table});"
+            f"CREATE UNIQUE INDEX IF NOT EXISTS {CACHE_TABLE}_idx ON {CACHE_TABLE} (img_id);",
+            is_file=False,
+        )
+        cached = set(db.img_ids_from_dbtable(CACHE_TABLE)) & set(img_ids)
+        if cached:
+            db.execute_sql_query(
+                f"DROP TABLE IF EXISTS {self.name}_cache_wanted;"
+                f"CREATE TABLE {self.name}_cache_wanted (img_id VARCHAR);",
+                is_file=False,
+            )
+            db.add_rows_to_table(
+                f"{self.name}_cache_wanted", ["img_id"], [(i,) for i in cached]
+            )
+            db.execute_sql_query(
+                f"""INSERT INTO {table}
+                    SELECT c.* FROM {CACHE_TABLE} c
+                    JOIN {self.name}_cache_wanted w ON w.img_id = c.img_id;
+                    DROP TABLE {self.name}_cache_wanted;""",
+                is_file=False,
+            )
+        return cached
+
+    def classify_images(self, mi, db, md, img_ids=None):
+        """Download and classify images. Without img_ids, all images of the metadata table.
+
+        Returns counts of requested, cached, classified and failed images.
+        """
+        if img_ids is None:
+            img_ids = db.img_ids_from_dbtable(f"{self.name}_img_metadata")
         if db.table_exists(f"{self.name}_img_classifications"):
             existing_img_ids = db.img_ids_from_dbtable(
                 f"{self.name}_img_classifications"
@@ -209,49 +386,60 @@ class AreaOfInterest:
 
         db.execute_sql_query(const.SQL_PREP_MODEL_RESULT, self.query_params)
 
-        missing_images_count = 0
+        counts = {"requested": len(img_ids), "cached": 0, "classified": 0, "failed": 0}
+        if self.classification_cache:
+            cached = self._classifications_from_cache(db, img_ids)
+            counts["cached"] = len(cached)
+            logging.info(f"classifications taken from cache: {len(cached)}")
+            img_ids = [img_id for img_id in img_ids if img_id not in cached]
+
+        header = [
+            "img_id",
+            "road_type_pred",
+            "road_type_prob",
+            "type_pred",
+            "type_class_prob",
+            "quality_pred",
+        ]
+        pano_angles = self._pano_view_angles(db)
+        if self.use_pano:
+            # the tile metadata lists them, but without a known direction they can not be cut
+            is_pano = set(db.img_ids_from_dbtable(f"{self.name}_img_metadata WHERE is_pano"))
+            uncuttable = is_pano - set(pano_angles)
+            counts["failed"] += len(uncuttable & set(img_ids))
+            img_ids = [img_id for img_id in img_ids if img_id not in uncuttable]
+
         for i in tqdm(
             range(0, len(img_ids), md.batch_size),
             desc=f"Download and classify {len(img_ids)} images",
         ):
             j = min(i + md.batch_size, len(img_ids))
+            downloaded = self._download_batch(mi, img_ids[i:j], pano_angles)
 
-            img_data = mi.query_imgs(
-                img_ids[i:j],
-                self.img_size,
-            )
-            # filter out none here
-            successful_img_ids = []
-            successful_img_data = []
-
-            for idx, img in enumerate(img_data):
-                if img is not None:
-                    successful_img_ids.append(img_ids[i + idx])
-                    successful_img_data.append(img)
-
-            model_output = md.batch_classifications(successful_img_data)
-
-            # add img_id to model_output
-            # start = time.time()
-            value_list = [
-                [img_id] + mo for img_id, mo in zip(successful_img_ids, model_output)
-            ]
-            header = [
-                "img_id",
-                "road_type_pred",
-                "road_type_prob",
-                "type_pred",
-                "type_class_prob",
-                "quality_pred",
-            ]
-            db.add_rows_to_table(f"{self.name}_img_classifications", header, value_list)
-            # print(f"db insert {time.time() - start}")
-            failed_count = len(img_ids[i:j]) - len(successful_img_data)
+            failed_count = len(img_ids[i:j]) - len(downloaded)
             if failed_count > 0:
                 logging.warning(f"Failed to download {failed_count} images in batch {i // md.batch_size + 1}")
-                missing_images_count += failed_count
-        if missing_images_count > 0:
-            logging.info(f"Failed to download {missing_images_count} images in total")
+                counts["failed"] += failed_count
+            if len(downloaded) == 0:
+                continue
+
+            views = [view for _, img_views in downloaded for view in img_views]
+            model_output = md.batch_classifications(views)
+
+            # add img_id to model_output; a 360° photo keeps the better of its views
+            value_list = []
+            position = 0
+            for img_id, img_views in downloaded:
+                outputs = model_output[position : position + len(img_views)]
+                position += len(img_views)
+                value_list.append([img_id] + max(outputs, key=_view_rank))
+            db.add_rows_to_table(f"{self.name}_img_classifications", header, value_list)
+            if self.classification_cache:
+                db.add_rows_to_table(CACHE_TABLE, header, value_list)
+            counts["classified"] += len(value_list)
+        if counts["failed"] > 0:
+            logging.info(f"Failed to download {counts['failed']} images in total")
+        return counts
 
     def imgs_to_shapefile(self, db, output_path):
         query = f"""

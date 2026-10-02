@@ -3,6 +3,9 @@ SELECT
   img_id,
   sequence_id,
   captured_at,
+  is_pano,
+  quality_score,
+  computed_compass_angle,
   st_transform(geom, {crs}) AS geom
 FROM
   {name}_img_metadata;
@@ -18,6 +21,9 @@ CREATE TABLE temp_table AS (
       img_id,
       p.sequence_id,
       p.captured_at,
+      p.is_pano,
+      p.quality_score,
+      p.computed_compass_angle,
       seg.way_id,
       seg.segment_id,
       p.geom,
