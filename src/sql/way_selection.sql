@@ -47,6 +47,7 @@ ways_selection.tags -> 'cycleway:both' as cycleway_both,
 ways_selection.tags -> 'sidewalk' as sidewalk,
 ways_selection.tags -> 'sidewalk:right' as sidewalk_right,
 ways_selection.tags -> 'sidewalk:left' as sidewalk_left,
+ways_selection.tags -> 'sidewalk:both' as sidewalk_both,
 ways_selection.tags -> 'foot' as foot,
 wg.geom
 FROM ways_selection
