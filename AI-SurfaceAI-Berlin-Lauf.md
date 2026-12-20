@@ -93,3 +93,17 @@ Die Zahlen sind aus Neukölln auf 32.201 Linien hochgerechnet, bei etwa 80 % bew
 ## Nächster Schritt
 
 Ein Lauf über die ganze Neukölln-Box in einer Nacht (`configs/neukoelln_thin.json` ohne `--dry_run`). Er liefert, was hier nur geschätzt ist: Fotos und Stunden je Box, Zeit der Datenbank-Schritte bei 300.000 Fotos, Anteil bewerteter Linien außerhalb des dichten Kerns und Abweichungen zu OSM auf 1.500 statt 56 Linien. Danach lässt sich entscheiden, ob das Radnetz in drei oder in fünf Wochen durchläuft und welche Challenge sich lohnt.
+
+## Entscheidung (2026-12-20)
+
+Kein Berlin-Lauf mit Klassifikation. Die Genauigkeit reicht nicht, um daraus OSM-Daten zu machen:
+
+- **Belag:** Im Testausschnitt stimmen 51 von 56 Linien mit OSM überein. Das sind fast nur Fahrbahnen aus Asphalt, die einfachste Klasse; „immer Asphalt“ käme auf ähnliche Werte. Von den fünf Abweichungen betreffen vier Radwege, Gehwege und Wege, also genau die Linien, um die es geht. Die Stichprobe ist zu klein für eine Quote je Klasse.
+- **Zustand (`smoothness`):** 38 von 55 in derselben Klasse wie OSM (69 %), der Rest meist eine Klasse daneben. Das reicht nirgends für einen Tag, nur für einen Hinweis.
+- Fahrbahnen, wo das Modell gut ist, sind auch von Hand am schnellsten erfasst.
+
+Stattdessen: eine gut gefilterte Oberfläche, in der Mapper Belag und Zustand selbst erfassen. Aus dieser Arbeit bleibt dafür nutzbar, was ohne Klassifikation auskommt:
+
+- Auswahl der Linien über den TILDA-Raum und fehlende Tags in OSM.
+- Auswahl der Fotos je Linie: neueste Fotostrecke, ein Foto je 20 m, berechnete Position, Qualitätsfilter.
+- Ansichten aus 360°-Fotos entlang der Linie, vorwärts und rückwärts.
