@@ -1,0 +1,5556 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/28496018/1",
+      "properties": {
+        "name": "way/28496018 road",
+        "osm_id": "way/28496018",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.764,
+        "conf_score": 1.0,
+        "n_imgs": 11,
+        "min_date": "2019-03-24T10:42:09+00:00",
+        "max_date": "2024-07-05T14:30:45+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 15.5,
+        "img_25": "513073853202295",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=513073853202295&focus=photo",
+        "img_50": "445866514144248",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=445866514144248&focus=photo",
+        "img_75": "979914712912984",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=979914712912984&focus=photo",
+        "img_ids": "513073853202295, 445866514144248, 979914712912984",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=513073853202295&focus=photo\n50% https://www.mapillary.com/app/?pKey=445866514144248&focus=photo\n75% https://www.mapillary.com/app/?pKey=979914712912984&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4251997,
+            52.480659997
+          ],
+          [
+            13.4251568,
+            52.480796997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28496018/4",
+      "properties": {
+        "name": "way/28496018 bike_lane",
+        "osm_id": "way/28496018",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.716,
+        "conf_score": 1.0,
+        "n_imgs": 38,
+        "min_date": "2016-05-05T10:47:15+00:00",
+        "max_date": "2026-07-13T16:04:08+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 15.5,
+        "img_25": "127863480389733",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=127863480389733&focus=photo",
+        "img_50": "4129822117079046",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=4129822117079046&focus=photo",
+        "img_75": "673558797336093",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=673558797336093&focus=photo",
+        "img_ids": "127863480389733, 4129822117079046, 673558797336093",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=127863480389733&focus=photo\n50% https://www.mapillary.com/app/?pKey=4129822117079046&focus=photo\n75% https://www.mapillary.com/app/?pKey=673558797336093&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.425185719,
+            52.480800375
+          ],
+          [
+            13.425228619,
+            52.480663375
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28496020/1",
+      "properties": {
+        "name": "way/28496020 road",
+        "osm_id": "way/28496020",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.694,
+        "conf_score": 1.0,
+        "n_imgs": 9,
+        "min_date": "2017-03-18T16:21:59+00:00",
+        "max_date": "2025-09-20T08:48:10+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 14.7,
+        "img_50": "767909530762254",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=767909530762254&focus=photo",
+        "img_ids": "767909530762254",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n50% https://www.mapillary.com/app/?pKey=767909530762254&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4249884,
+            52.480762097
+          ],
+          [
+            13.4250314,
+            52.480632797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28496020/4",
+      "properties": {
+        "name": "way/28496020 bike_lane",
+        "osm_id": "way/28496020",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.349,
+        "conf_score": 1.0,
+        "n_imgs": 27,
+        "min_date": "2017-03-18T16:21:56+00:00",
+        "max_date": "2026-07-22T09:39:12+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 14.7,
+        "img_50": "514955402841645",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=514955402841645&focus=photo",
+        "img_ids": "514955402841645",
+        "description": "pred asphalt / excellent (OSM asphalt / excellent, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=514955402841645&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.425002546,
+            52.480629219
+          ],
+          [
+            13.424959546,
+            52.480758519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28496023/1",
+      "properties": {
+        "name": "way/28496023 road",
+        "osm_id": "way/28496023",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.52,
+        "conf_score": 1.0,
+        "n_imgs": 16,
+        "min_date": "2019-07-18T18:06:21+00:00",
+        "max_date": "2026-08-02T10:06:31+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.9,
+        "img_50": "1632465250891700",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1632465250891700&focus=photo",
+        "img_ids": "1632465250891700",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1632465250891700&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4336413,
+            52.478472897
+          ],
+          [
+            13.4334697,
+            52.478450897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28496023/4",
+      "properties": {
+        "name": "way/28496023 bike_lane",
+        "osm_id": "way/28496023",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.588,
+        "conf_score": 1.0,
+        "n_imgs": 56,
+        "min_date": "2016-02-28T08:48:38+00:00",
+        "max_date": "2026-08-02T10:09:15+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.9,
+        "img_50": "474860555123290",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=474860555123290&focus=photo",
+        "img_ids": "474860555123290",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=474860555123290&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.433463654,
+            52.478468484
+          ],
+          [
+            13.433635254,
+            52.478490484
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/42852292/1",
+      "properties": {
+        "name": "way/42852292 road",
+        "osm_id": "way/42852292",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.403,
+        "conf_score": 1.0,
+        "n_imgs": 167,
+        "min_date": "2016-02-28T08:50:37+00:00",
+        "max_date": "2026-07-24T14:24:16+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-01-08T15:01:09",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 61.2,
+        "img_25": "244551844092337",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=244551844092337&focus=photo",
+        "img_50": "2202358996566586",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2202358996566586&focus=photo",
+        "img_75": "456580295438481",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=456580295438481&focus=photo",
+        "img_ids": "244551844092337, 2202358996566586, 456580295438481",
+        "description": "pred asphalt / excellent (OSM asphalt / excellent, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=244551844092337&focus=photo\n50% https://www.mapillary.com/app/?pKey=2202358996566586&focus=photo\n75% https://www.mapillary.com/app/?pKey=456580295438481&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4244389,
+            52.477357797
+          ],
+          [
+            13.4246059,
+            52.477377297
+          ],
+          [
+            13.424660177,
+            52.47738362
+          ],
+          [
+            13.4246617,
+            52.477383797
+          ],
+          [
+            13.424881475,
+            52.477409376
+          ],
+          [
+            13.4248997,
+            52.477411497
+          ],
+          [
+            13.4249968,
+            52.477422797
+          ],
+          [
+            13.425102783,
+            52.477435102
+          ],
+          [
+            13.4253241,
+            52.477460797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137623800/1",
+      "properties": {
+        "name": "way/137623800 road",
+        "osm_id": "way/137623800",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Flughafenstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.759,
+        "conf_score": 0.918,
+        "n_imgs": 149,
+        "min_date": "2015-12-05T09:44:49+00:00",
+        "max_date": "2026-04-03T11:13:50+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-04-22T21:32:47",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 29.5,
+        "img_25": "400068181488849",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=400068181488849&focus=photo",
+        "img_50": "167097198675370",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=167097198675370&focus=photo",
+        "img_75": "101467842287857",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=101467842287857&focus=photo",
+        "img_ids": "400068181488849, 167097198675370, 101467842287857",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=400068181488849&focus=photo\n50% https://www.mapillary.com/app/?pKey=167097198675370&focus=photo\n75% https://www.mapillary.com/app/?pKey=101467842287857&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4333753,
+            52.481796297
+          ],
+          [
+            13.4335245,
+            52.481813697
+          ],
+          [
+            13.4335553,
+            52.481819497
+          ],
+          [
+            13.4335791,
+            52.481826797
+          ],
+          [
+            13.433583806,
+            52.481829346
+          ],
+          [
+            13.4336356,
+            52.481857397
+          ],
+          [
+            13.433703,
+            52.481937697
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137623800/4",
+      "properties": {
+        "name": "way/137623800 bike_lane",
+        "osm_id": "way/137623800",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Flughafenstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.864,
+        "conf_score": 1.0,
+        "n_imgs": 8,
+        "min_date": "2024-02-26T11:14:20+00:00",
+        "max_date": "2026-04-03T11:13:43+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-04-22T21:32:47",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 31.3,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.433603346,
+              52.481815906
+            ],
+            [
+              13.433598639,
+              52.481813357
+            ],
+            [
+              13.433592316,
+              52.481810741
+            ],
+            [
+              13.433568516,
+              52.481803441
+            ],
+            [
+              13.433563975,
+              52.481802326
+            ],
+            [
+              13.433533175,
+              52.481796526
+            ],
+            [
+              13.43353002,
+              52.481796046
+            ],
+            [
+              13.43338082,
+              52.481778646
+            ]
+          ],
+          [
+            [
+              13.433729204,
+              52.481929507
+            ],
+            [
+              13.433661804,
+              52.481849207
+            ],
+            [
+              13.433658872,
+              52.481846392
+            ],
+            [
+              13.433655139,
+              52.481843957
+            ],
+            [
+              13.433603346,
+              52.481815906
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137623800/5",
+      "properties": {
+        "name": "way/137623800 bike_lane",
+        "osm_id": "way/137623800",
+        "part_id": 5,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Flughafenstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.423,
+        "conf_score": 1.0,
+        "n_imgs": 11,
+        "min_date": "2024-02-26T11:14:20+00:00",
+        "max_date": "2026-04-03T11:13:48+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-04-22T21:32:47",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 27.7,
+        "img_ids": "",
+        "description": "pred asphalt / excellent (OSM asphalt / excellent, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.43336978,
+              52.481813949
+            ],
+            [
+              13.433517381,
+              52.481831162
+            ],
+            [
+              13.433544278,
+              52.481836227
+            ],
+            [
+              13.433562442,
+              52.481841798
+            ],
+            [
+              13.433564267,
+              52.481842787
+            ]
+          ],
+          [
+            [
+              13.433564267,
+              52.481842787
+            ],
+            [
+              13.43361192,
+              52.481868595
+            ],
+            [
+              13.433676796,
+              52.481945888
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/155605360/1",
+      "properties": {
+        "name": "way/155605360 road",
+        "osm_id": "way/155605360",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.929,
+        "conf_score": 1.0,
+        "n_imgs": 15,
+        "min_date": "2015-12-05T10:00:00+00:00",
+        "max_date": "2026-09-10T12:08:38+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 56.0,
+        "img_25": "1082571695895824",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1082571695895824&focus=photo",
+        "img_50": "4024477151161544",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=4024477151161544&focus=photo",
+        "img_75": "632826251452015",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=632826251452015&focus=photo",
+        "img_ids": "1082571695895824, 4024477151161544, 632826251452015",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1082571695895824&focus=photo\n50% https://www.mapillary.com/app/?pKey=4024477151161544&focus=photo\n75% https://www.mapillary.com/app/?pKey=632826251452015&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4261682,
+            52.477564997
+          ],
+          [
+            13.4264048,
+            52.477557597
+          ],
+          [
+            13.4264411,
+            52.477562297
+          ],
+          [
+            13.426441859,
+            52.477562397
+          ],
+          [
+            13.4266863,
+            52.477594397
+          ],
+          [
+            13.426710511,
+            52.477597701
+          ],
+          [
+            13.4268402,
+            52.477615397
+          ],
+          [
+            13.4268641,
+            52.477618697
+          ],
+          [
+            13.4269309,
+            52.477627797
+          ],
+          [
+            13.4269787,
+            52.477634297
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/155605360/4",
+      "properties": {
+        "name": "way/155605360 bike_lane",
+        "osm_id": "way/155605360",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.68,
+        "conf_score": 0.97,
+        "n_imgs": 51,
+        "min_date": "2017-04-01T07:24:44+00:00",
+        "max_date": "2026-09-10T12:08:37+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 56.5,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.426448027,
+              52.477544826
+            ],
+            [
+              13.426447268,
+              52.477544727
+            ],
+            [
+              13.426447203,
+              52.477544718
+            ],
+            [
+              13.426410903,
+              52.477540018
+            ],
+            [
+              13.426403287,
+              52.477539651
+            ],
+            [
+              13.426166687,
+              52.477547051
+            ]
+          ],
+          [
+            [
+              13.426985096,
+              52.477616757
+            ],
+            [
+              13.426937301,
+              52.477610258
+            ],
+            [
+              13.426870548,
+              52.477601164
+            ],
+            [
+              13.426847119,
+              52.477597929
+            ],
+            [
+              13.426846689,
+              52.47759787
+            ],
+            [
+              13.426846617,
+              52.47759786
+            ],
+            [
+              13.426716928,
+              52.477580164
+            ],
+            [
+              13.426692717,
+              52.47757686
+            ],
+            [
+              13.426692468,
+              52.477576827
+            ],
+            [
+              13.426448027,
+              52.477544826
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/413997566/1",
+      "properties": {
+        "name": "way/413997566 road",
+        "osm_id": "way/413997566",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.658,
+        "conf_score": 0.982,
+        "n_imgs": 106,
+        "min_date": "2016-02-28T08:50:17+00:00",
+        "max_date": "2026-08-02T10:11:28+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 50.6,
+        "img_25": "188619524281338",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=188619524281338&focus=photo",
+        "img_50": "844747069469770",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=844747069469770&focus=photo",
+        "img_75": "511531974540766",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=511531974540766&focus=photo",
+        "img_ids": "188619524281338, 844747069469770, 511531974540766",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=188619524281338&focus=photo\n50% https://www.mapillary.com/app/?pKey=844747069469770&focus=photo\n75% https://www.mapillary.com/app/?pKey=511531974540766&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4273233,
+            52.477765897
+          ],
+          [
+            13.4272459,
+            52.477755997
+          ],
+          [
+            13.42708035,
+            52.477734916
+          ],
+          [
+            13.4269899,
+            52.477723397
+          ],
+          [
+            13.426917,
+            52.477714097
+          ],
+          [
+            13.426837386,
+            52.477703974
+          ],
+          [
+            13.426836,
+            52.477703797
+          ],
+          [
+            13.4267259,
+            52.477689797
+          ],
+          [
+            13.4265944,
+            52.477673097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/446859359/1",
+      "properties": {
+        "name": "way/446859359 road",
+        "osm_id": "way/446859359",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.63,
+        "conf_score": 1.0,
+        "n_imgs": 9,
+        "min_date": "2019-07-18T18:06:18+00:00",
+        "max_date": "2026-09-17T15:27:38+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.6,
+        "img_50": "2247615539428457",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2247615539428457&focus=photo",
+        "img_ids": "2247615539428457",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=2247615539428457&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4329132,
+            52.478378197
+          ],
+          [
+            13.4330803,
+            52.478399197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/446859359/4",
+      "properties": {
+        "name": "way/446859359 bike_lane",
+        "osm_id": "way/446859359",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.604,
+        "conf_score": 1.0,
+        "n_imgs": 9,
+        "min_date": "2019-07-18T18:06:17+00:00",
+        "max_date": "2026-08-02T10:06:20+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.6,
+        "img_50": "1169452936869750",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1169452936869750&focus=photo",
+        "img_ids": "1169452936869750",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1169452936869750&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.433086231,
+            52.478381596
+          ],
+          [
+            13.432919131,
+            52.478360596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493504250/1",
+      "properties": {
+        "name": "way/493504250 path",
+        "osm_id": "way/493504250",
+        "part_id": 1,
+        "road_type": "path",
+        "highway": "path",
+        "osm_name": null,
+        "pred_surface": "paving_stones",
+        "pred_smoothness": "intermediate",
+        "quali_pred": 2.767,
+        "conf_score": 0.367,
+        "n_imgs": 15,
+        "min_date": "2017-09-19T08:57:13+00:00",
+        "max_date": "2023-10-14T07:38:51+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2025-11-18T21:02:17",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 23.5,
+        "img_25": "6652515798101852",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=6652515798101852&focus=photo",
+        "img_50": "1407168573473959",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1407168573473959&focus=photo",
+        "img_75": "309664390613262",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=309664390613262&focus=photo",
+        "img_ids": "6652515798101852, 1407168573473959, 309664390613262",
+        "description": "pred paving_stones / intermediate (OSM paving_stones / intermediate, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=6652515798101852&focus=photo\n50% https://www.mapillary.com/app/?pKey=1407168573473959&focus=photo\n75% https://www.mapillary.com/app/?pKey=309664390613262&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4296762,
+            52.475579597
+          ],
+          [
+            13.4296851,
+            52.475597097
+          ],
+          [
+            13.4296823,
+            52.475605097
+          ],
+          [
+            13.429655684,
+            52.475682426
+          ],
+          [
+            13.4296263,
+            52.475767797
+          ],
+          [
+            13.4296202,
+            52.475785697
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/634006104/1",
+      "properties": {
+        "name": "way/634006104 path",
+        "osm_id": "way/634006104",
+        "part_id": 1,
+        "road_type": "path",
+        "highway": "path",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.953,
+        "conf_score": 0.51,
+        "n_imgs": 106,
+        "min_date": "2017-09-19T08:56:18+00:00",
+        "max_date": "2026-04-12T07:52:01+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T22:32:03",
+        "surface_match": "differs",
+        "smoothness_match": "same",
+        "length_m": 67.7,
+        "img_25": "3136564786650286",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=3136564786650286&focus=photo",
+        "img_50": "489199585469583",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=489199585469583&focus=photo",
+        "img_75": "305788424446734",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=305788424446734&focus=photo",
+        "img_ids": "3136564786650286, 489199585469583, 305788424446734",
+        "description": "pred asphalt / good (OSM paving_stones / good, surface differs, smoothness same)\n25% https://www.mapillary.com/app/?pKey=3136564786650286&focus=photo\n50% https://www.mapillary.com/app/?pKey=489199585469583&focus=photo\n75% https://www.mapillary.com/app/?pKey=305788424446734&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4290322,
+            52.477259997
+          ],
+          [
+            13.4291165,
+            52.477270097
+          ],
+          [
+            13.4291031,
+            52.477308397
+          ],
+          [
+            13.429083802,
+            52.477367703
+          ],
+          [
+            13.429058,
+            52.477446997
+          ],
+          [
+            13.429035232,
+            52.477516848
+          ],
+          [
+            13.428986619,
+            52.477665988
+          ],
+          [
+            13.428949,
+            52.477781397
+          ],
+          [
+            13.4289206,
+            52.477811097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/651496149/1",
+      "properties": {
+        "name": "way/651496149 road",
+        "osm_id": "way/651496149",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.999,
+        "conf_score": 0.917,
+        "n_imgs": 12,
+        "min_date": "2019-02-24T15:24:57+00:00",
+        "max_date": "2025-04-20T07:31:45+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 14.3,
+        "img_50": "309502550689399",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=309502550689399&focus=photo",
+        "img_ids": "309502550689399",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=309502550689399&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4329115,
+            52.478460797
+          ],
+          [
+            13.4328487,
+            52.478455997
+          ],
+          [
+            13.4327049,
+            52.478438797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/651496149/4",
+      "properties": {
+        "name": "way/651496149 bike_lane",
+        "osm_id": "way/651496149",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.502,
+        "conf_score": 1.0,
+        "n_imgs": 49,
+        "min_date": "2016-02-28T08:48:49+00:00",
+        "max_date": "2026-08-02T10:09:35+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 14.4,
+        "img_50": "805432553405283",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=805432553405283&focus=photo",
+        "img_ids": "805432553405283",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=805432553405283&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.432699245,
+            52.478456432
+          ],
+          [
+            13.432843045,
+            52.478473632
+          ],
+          [
+            13.432845048,
+            52.478473829
+          ],
+          [
+            13.432907848,
+            52.478478629
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644561/1",
+      "properties": {
+        "name": "way/764644561 road",
+        "osm_id": "way/764644561",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.863,
+        "conf_score": 1.0,
+        "n_imgs": 8,
+        "min_date": "2019-07-18T18:06:14+00:00",
+        "max_date": "2026-04-03T12:21:32+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 34.7,
+        "img_25": "2435790750253722",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=2435790750253722&focus=photo",
+        "img_50": "2115778842602161",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2115778842602161&focus=photo",
+        "img_75": "504647013899840",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=504647013899840&focus=photo",
+        "img_ids": "2435790750253722, 2115778842602161, 504647013899840",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=2435790750253722&focus=photo\n50% https://www.mapillary.com/app/?pKey=2115778842602161&focus=photo\n75% https://www.mapillary.com/app/?pKey=504647013899840&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4321096,
+            52.478279197
+          ],
+          [
+            13.432360146,
+            52.478310508
+          ],
+          [
+            13.4324921,
+            52.478326997
+          ],
+          [
+            13.4325489,
+            52.478334097
+          ],
+          [
+            13.4326107,
+            52.478341797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644561/4",
+      "properties": {
+        "name": "way/764644561 bike_lane",
+        "osm_id": "way/764644561",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.612,
+        "conf_score": 1.0,
+        "n_imgs": 24,
+        "min_date": "2019-07-18T18:06:10+00:00",
+        "max_date": "2025-06-22T09:38:48+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 34.7,
+        "img_25": "470565374172559",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=470565374172559&focus=photo",
+        "img_50": "381973339914568",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=381973339914568&focus=photo",
+        "img_75": "2695988364025026",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=2695988364025026&focus=photo",
+        "img_ids": "470565374172559, 381973339914568, 2695988364025026",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=470565374172559&focus=photo\n50% https://www.mapillary.com/app/?pKey=381973339914568&focus=photo\n75% https://www.mapillary.com/app/?pKey=2695988364025026&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.432616582,
+            52.47832419
+          ],
+          [
+            13.432554791,
+            52.478316491
+          ],
+          [
+            13.432498,
+            52.478309392
+          ],
+          [
+            13.432366045,
+            52.478292903
+          ],
+          [
+            13.432115499,
+            52.478261592
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644562/1",
+      "properties": {
+        "name": "way/764644562 road",
+        "osm_id": "way/764644562",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.255,
+        "conf_score": 0.5,
+        "n_imgs": 18,
+        "min_date": "2020-09-25T16:02:23+00:00",
+        "max_date": "2026-09-04T07:21:04+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.1,
+        "img_25": "944425966359633",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=944425966359633&focus=photo",
+        "img_50": "1849977799319378",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1849977799319378&focus=photo",
+        "img_75": "824178404866674",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=824178404866674&focus=photo",
+        "img_ids": "944425966359633, 1849977799319378, 824178404866674",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=944425966359633&focus=photo\n50% https://www.mapillary.com/app/?pKey=1849977799319378&focus=photo\n75% https://www.mapillary.com/app/?pKey=824178404866674&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4286883,
+            52.477849497
+          ],
+          [
+            13.4287253,
+            52.477854197
+          ],
+          [
+            13.4288551,
+            52.477870497
+          ],
+          [
+            13.428869337,
+            52.477872286
+          ],
+          [
+            13.4290143,
+            52.477890497
+          ],
+          [
+            13.4290504,
+            52.477894997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644562/4",
+      "properties": {
+        "name": "way/764644562 bike_lane",
+        "osm_id": "way/764644562",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.686,
+        "conf_score": 1.0,
+        "n_imgs": 28,
+        "min_date": "2017-09-19T08:55:49+00:00",
+        "max_date": "2026-09-04T07:21:02+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.1,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.428875266,
+              52.477854685
+            ],
+            [
+              13.428861029,
+              52.477852896
+            ],
+            [
+              13.428731259,
+              52.4778366
+            ],
+            [
+              13.428694292,
+              52.477831904
+            ]
+          ],
+          [
+            [
+              13.429056285,
+              52.47787739
+            ],
+            [
+              13.429020207,
+              52.477872893
+            ],
+            [
+              13.428875266,
+              52.477854685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644563/1",
+      "properties": {
+        "name": "way/764644563 road",
+        "osm_id": "way/764644563",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.512,
+        "conf_score": 0.8,
+        "n_imgs": 8,
+        "min_date": "2020-01-05T10:56:08+00:00",
+        "max_date": "2026-09-04T07:21:00+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 91.7,
+        "img_25": "305874314533973",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=305874314533973&focus=photo",
+        "img_50": "756399782142263",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=756399782142263&focus=photo",
+        "img_75": "299914921678801",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=299914921678801&focus=photo",
+        "img_ids": "305874314533973, 756399782142263, 299914921678801",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=305874314533973&focus=photo\n50% https://www.mapillary.com/app/?pKey=756399782142263&focus=photo\n75% https://www.mapillary.com/app/?pKey=299914921678801&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4273657,
+            52.477682997
+          ],
+          [
+            13.427630221,
+            52.477716293
+          ],
+          [
+            13.427894743,
+            52.477749587
+          ],
+          [
+            13.4281292,
+            52.477779097
+          ],
+          [
+            13.428159264,
+            52.477782883
+          ],
+          [
+            13.428423782,
+            52.477816191
+          ],
+          [
+            13.4286883,
+            52.477849497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644563/4",
+      "properties": {
+        "name": "way/764644563 bike_lane",
+        "osm_id": "way/764644563",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.578,
+        "conf_score": 0.965,
+        "n_imgs": 51,
+        "min_date": "2019-07-18T18:05:38+00:00",
+        "max_date": "2026-09-04T07:20:56+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 91.7,
+        "img_25": "1712534333456818",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1712534333456818&focus=photo",
+        "img_50": "437633598702246",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=437633598702246&focus=photo",
+        "img_75": "902283886009231",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=902283886009231&focus=photo",
+        "img_ids": "1712534333456818, 437633598702246, 902283886009231",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1712534333456818&focus=photo\n50% https://www.mapillary.com/app/?pKey=437633598702246&focus=photo\n75% https://www.mapillary.com/app/?pKey=902283886009231&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.428694242,
+            52.477831898
+          ],
+          [
+            13.428429724,
+            52.477798591
+          ],
+          [
+            13.428165206,
+            52.477765283
+          ],
+          [
+            13.428135142,
+            52.477761498
+          ],
+          [
+            13.427900682,
+            52.477731987
+          ],
+          [
+            13.427636161,
+            52.477698693
+          ],
+          [
+            13.42737164,
+            52.477665397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644564/4",
+      "properties": {
+        "name": "way/764644564 bike_lane",
+        "osm_id": "way/764644564",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.544,
+        "conf_score": 0.984,
+        "n_imgs": 136,
+        "min_date": "2019-07-18T18:05:43+00:00",
+        "max_date": "2026-04-03T12:21:24+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 212.2,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.430446572,
+              52.4780528
+            ],
+            [
+              13.430438502,
+              52.478051793
+            ],
+            [
+              13.430314836,
+              52.478036297
+            ],
+            [
+              13.430168548,
+              52.478017827
+            ],
+            [
+              13.4298905,
+              52.477982721
+            ],
+            [
+              13.429612452,
+              52.477947615
+            ],
+            [
+              13.429334405,
+              52.477912507
+            ],
+            [
+              13.429056358,
+              52.4778774
+            ]
+          ],
+          [
+            [
+              13.432115505,
+              52.478261593
+            ],
+            [
+              13.431837351,
+              52.478226796
+            ],
+            [
+              13.431559198,
+              52.478191998
+            ],
+            [
+              13.431281045,
+              52.478157199
+            ],
+            [
+              13.431041207,
+              52.478127193
+            ],
+            [
+              13.431002895,
+              52.478122398
+            ],
+            [
+              13.430814313,
+              52.478098794
+            ],
+            [
+              13.430724764,
+              52.478087566
+            ],
+            [
+              13.430651618,
+              52.478078395
+            ],
+            [
+              13.430494593,
+              52.478058792
+            ],
+            [
+              13.430446572,
+              52.4780528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644565/1",
+      "properties": {
+        "name": "way/764644565 road",
+        "osm_id": "way/764644565",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.769,
+        "conf_score": 0.869,
+        "n_imgs": 56,
+        "min_date": "2016-02-28T08:50:09+00:00",
+        "max_date": "2026-08-02T10:11:04+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 92.7,
+        "img_25": "217798930330264",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=217798930330264&focus=photo",
+        "img_50": "223842572837358",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=223842572837358&focus=photo",
+        "img_75": "1864369763727414",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1864369763727414&focus=photo",
+        "img_ids": "217798930330264, 223842572837358, 1864369763727414",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=217798930330264&focus=photo\n50% https://www.mapillary.com/app/?pKey=223842572837358&focus=photo\n75% https://www.mapillary.com/app/?pKey=1864369763727414&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4286602,
+            52.477932397
+          ],
+          [
+            13.428392819,
+            52.477899099
+          ],
+          [
+            13.428125439,
+            52.477865799
+          ],
+          [
+            13.427858059,
+            52.477832499
+          ],
+          [
+            13.427590679,
+            52.477799199
+          ],
+          [
+            13.4273233,
+            52.477765897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644565/4",
+      "properties": {
+        "name": "way/764644565 bike_lane",
+        "osm_id": "way/764644565",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.665,
+        "conf_score": 0.986,
+        "n_imgs": 221,
+        "min_date": "2016-02-28T08:50:03+00:00",
+        "max_date": "2026-08-02T10:11:18+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 92.7,
+        "img_25": "995020668458269",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=995020668458269&focus=photo",
+        "img_50": "944140962845344",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=944140962845344&focus=photo",
+        "img_75": "478397259940249",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=478397259940249&focus=photo",
+        "img_ids": "995020668458269, 944140962845344, 478397259940249",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=995020668458269&focus=photo\n50% https://www.mapillary.com/app/?pKey=944140962845344&focus=photo\n75% https://www.mapillary.com/app/?pKey=478397259940249&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.42731742,
+            52.477783505
+          ],
+          [
+            13.427584799,
+            52.477816806
+          ],
+          [
+            13.427852179,
+            52.477850107
+          ],
+          [
+            13.428119559,
+            52.477883407
+          ],
+          [
+            13.42838694,
+            52.477916706
+          ],
+          [
+            13.428654321,
+            52.477950005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644566/1",
+      "properties": {
+        "name": "way/764644566 road",
+        "osm_id": "way/764644566",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.105,
+        "conf_score": 0.892,
+        "n_imgs": 27,
+        "min_date": "2016-02-28T08:50:00+00:00",
+        "max_date": "2026-04-12T07:52:07+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.0,
+        "img_25": "796856764555983",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=796856764555983&focus=photo",
+        "img_50": "482516809676355",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=482516809676355&focus=photo",
+        "img_75": "1113658699122659",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1113658699122659&focus=photo",
+        "img_ids": "796856764555983, 482516809676355, 1113658699122659",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=796856764555983&focus=photo\n50% https://www.mapillary.com/app/?pKey=482516809676355&focus=photo\n75% https://www.mapillary.com/app/?pKey=1113658699122659&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4290214,
+            52.477977697
+          ],
+          [
+            13.4289852,
+            52.477973197
+          ],
+          [
+            13.4288429,
+            52.477955097
+          ],
+          [
+            13.428840868,
+            52.477954845
+          ],
+          [
+            13.4286971,
+            52.477936997
+          ],
+          [
+            13.4286602,
+            52.477932397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644566/4",
+      "properties": {
+        "name": "way/764644566 bike_lane",
+        "osm_id": "way/764644566",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.856,
+        "conf_score": 0.958,
+        "n_imgs": 71,
+        "min_date": "2016-02-28T08:49:59+00:00",
+        "max_date": "2026-09-04T07:21:06+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.1,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.428654315,
+              52.477950004
+            ],
+            [
+              13.428691215,
+              52.477954604
+            ],
+            [
+              13.428835007,
+              52.477972455
+            ]
+          ],
+          [
+            [
+              13.428835007,
+              52.477972455
+            ],
+            [
+              13.428836969,
+              52.477972699
+            ],
+            [
+              13.428844788,
+              52.477973693
+            ],
+            [
+              13.4289792,
+              52.47799079
+            ],
+            [
+              13.428979331,
+              52.477990806
+            ],
+            [
+              13.429015531,
+              52.477995306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644567/1",
+      "properties": {
+        "name": "way/764644567 road",
+        "osm_id": "way/764644567",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.443,
+        "conf_score": 0.929,
+        "n_imgs": 12,
+        "min_date": "2016-02-28T08:49:49+00:00",
+        "max_date": "2021-12-13T12:19:48+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 31.7,
+        "img_25": "4026589684093788",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=4026589684093788&focus=photo",
+        "img_50": "114035817419717",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=114035817419717&focus=photo",
+        "img_75": "176293447694538",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=176293447694538&focus=photo",
+        "img_ids": "4026589684093788, 114035817419717, 176293447694538",
+        "description": "pred asphalt / excellent (OSM asphalt / good, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=4026589684093788&focus=photo\n50% https://www.mapillary.com/app/?pKey=114035817419717&focus=photo\n75% https://www.mapillary.com/app/?pKey=176293447694538&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.430156,
+            52.478121897
+          ],
+          [
+            13.4299274,
+            52.478092848
+          ],
+          [
+            13.4296988,
+            52.478063797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644567/4",
+      "properties": {
+        "name": "way/764644567 bike_lane",
+        "osm_id": "way/764644567",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.671,
+        "conf_score": 0.944,
+        "n_imgs": 72,
+        "min_date": "2016-02-28T08:49:47+00:00",
+        "max_date": "2026-08-02T10:10:36+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 31.7,
+        "img_25": "340576200785971",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=340576200785971&focus=photo",
+        "img_50": "313672327094056",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=313672327094056&focus=photo",
+        "img_75": "1365882317105443",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1365882317105443&focus=photo",
+        "img_ids": "340576200785971, 313672327094056, 1365882317105443",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=340576200785971&focus=photo\n50% https://www.mapillary.com/app/?pKey=313672327094056&focus=photo\n75% https://www.mapillary.com/app/?pKey=1365882317105443&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.429692805,
+            52.478081391
+          ],
+          [
+            13.429921405,
+            52.478110441
+          ],
+          [
+            13.430150006,
+            52.478139491
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644568/4",
+      "properties": {
+        "name": "way/764644568 bike_lane",
+        "osm_id": "way/764644568",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.517,
+        "conf_score": 0.958,
+        "n_imgs": 48,
+        "min_date": "2016-02-28T08:49:44+00:00",
+        "max_date": "2026-08-02T10:10:28+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 17.2,
+        "img_25": "1523743628361765",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1523743628361765&focus=photo",
+        "img_50": "199087072048645",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=199087072048645&focus=photo",
+        "img_75": "2894196377486938",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=2894196377486938&focus=photo",
+        "img_ids": "1523743628361765, 199087072048645, 2894196377486938",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1523743628361765&focus=photo\n50% https://www.mapillary.com/app/?pKey=199087072048645&focus=photo\n75% https://www.mapillary.com/app/?pKey=2894196377486938&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.430149995,
+            52.478139489
+          ],
+          [
+            13.430274895,
+            52.478155389
+          ],
+          [
+            13.430398299,
+            52.47817109
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644569/1",
+      "properties": {
+        "name": "way/764644569 road",
+        "osm_id": "way/764644569",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.694,
+        "conf_score": 0.875,
+        "n_imgs": 6,
+        "min_date": "2019-02-24T15:25:19+00:00",
+        "max_date": "2024-03-19T14:48:26+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 32.8,
+        "img_25": "1121573011700487",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1121573011700487&focus=photo",
+        "img_50": "938425087753378",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=938425087753378&focus=photo",
+        "img_75": "432505895026945",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=432505895026945&focus=photo",
+        "img_ids": "1121573011700487, 938425087753378, 432505895026945",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1121573011700487&focus=photo\n50% https://www.mapillary.com/app/?pKey=938425087753378&focus=photo\n75% https://www.mapillary.com/app/?pKey=432505895026945&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4308774,
+            52.478213597
+          ],
+          [
+            13.43064085,
+            52.478183548
+          ],
+          [
+            13.4304043,
+            52.478153497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644569/4",
+      "properties": {
+        "name": "way/764644569 bike_lane",
+        "osm_id": "way/764644569",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.594,
+        "conf_score": 0.989,
+        "n_imgs": 86,
+        "min_date": "2016-02-28T08:49:39+00:00",
+        "max_date": "2026-08-02T10:10:23+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 32.8,
+        "img_25": "713881854094699",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=713881854094699&focus=photo",
+        "img_50": "1851432471700692",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1851432471700692&focus=photo",
+        "img_75": "249016597300463",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=249016597300463&focus=photo",
+        "img_ids": "713881854094699, 1851432471700692, 249016597300463",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=713881854094699&focus=photo\n50% https://www.mapillary.com/app/?pKey=1851432471700692&focus=photo\n75% https://www.mapillary.com/app/?pKey=249016597300463&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.430398307,
+            52.478171091
+          ],
+          [
+            13.430634857,
+            52.478201141
+          ],
+          [
+            13.430871408,
+            52.478231191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644570/4",
+      "properties": {
+        "name": "way/764644570 bike_lane",
+        "osm_id": "way/764644570",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.525,
+        "conf_score": 1.0,
+        "n_imgs": 50,
+        "min_date": "2016-02-28T08:49:37+00:00",
+        "max_date": "2026-08-02T10:10:15+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 18.3,
+        "img_25": "939544410164092",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=939544410164092&focus=photo",
+        "img_50": "303046117997044",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=303046117997044&focus=photo",
+        "img_75": "899432467571844",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=899432467571844&focus=photo",
+        "img_ids": "939544410164092, 303046117997044, 899432467571844",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=939544410164092&focus=photo\n50% https://www.mapillary.com/app/?pKey=303046117997044&focus=photo\n75% https://www.mapillary.com/app/?pKey=899432467571844&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.430871394,
+            52.478231189
+          ],
+          [
+            13.43100017,
+            52.478247586
+          ],
+          [
+            13.431025845,
+            52.478250883
+          ],
+          [
+            13.431026052,
+            52.478250909
+          ],
+          [
+            13.431135052,
+            52.478264409
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644571/1",
+      "properties": {
+        "name": "way/764644571 road",
+        "osm_id": "way/764644571",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.66,
+        "conf_score": 0.875,
+        "n_imgs": 6,
+        "min_date": "2016-02-28T08:49:32+00:00",
+        "max_date": "2020-09-25T16:01:07+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 27.3,
+        "img_25": "335310438162493",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=335310438162493&focus=photo",
+        "img_50": "128463202641380",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=128463202641380&focus=photo",
+        "img_75": "969878197110073",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=969878197110073&focus=photo",
+        "img_ids": "335310438162493, 128463202641380, 969878197110073",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=335310438162493&focus=photo\n50% https://www.mapillary.com/app/?pKey=128463202641380&focus=photo\n75% https://www.mapillary.com/app/?pKey=969878197110073&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4315354,
+            52.478295697
+          ],
+          [
+            13.43133815,
+            52.478271248
+          ],
+          [
+            13.4311409,
+            52.478246797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644571/4",
+      "properties": {
+        "name": "way/764644571 bike_lane",
+        "osm_id": "way/764644571",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.643,
+        "conf_score": 1.0,
+        "n_imgs": 78,
+        "min_date": "2016-02-28T08:49:33+00:00",
+        "max_date": "2026-08-02T10:10:10+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 27.3,
+        "img_25": "3630965680401091",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=3630965680401091&focus=photo",
+        "img_50": "979562678393103",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=979562678393103&focus=photo",
+        "img_75": "2112047263073821",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=2112047263073821&focus=photo",
+        "img_ids": "3630965680401091, 979562678393103, 2112047263073821",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=3630965680401091&focus=photo\n50% https://www.mapillary.com/app/?pKey=979562678393103&focus=photo\n75% https://www.mapillary.com/app/?pKey=2112047263073821&focus=photo"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.431135047,
+              52.478264408
+            ],
+            [
+              13.431332297,
+              52.478288859
+            ]
+          ],
+          [
+            [
+              13.431332297,
+              52.478288859
+            ],
+            [
+              13.431529547,
+              52.478313308
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644573/1",
+      "properties": {
+        "name": "way/764644573 road",
+        "osm_id": "way/764644573",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.885,
+        "conf_score": 0.875,
+        "n_imgs": 9,
+        "min_date": "2016-02-28T08:49:27+00:00",
+        "max_date": "2021-09-09T15:08:10+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.7,
+        "img_25": "1079176582569687",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1079176582569687&focus=photo",
+        "img_50": "3993662177387837",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=3993662177387837&focus=photo",
+        "img_75": "894636927817235",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=894636927817235&focus=photo",
+        "img_ids": "1079176582569687, 3993662177387837, 894636927817235",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1079176582569687&focus=photo\n50% https://www.mapillary.com/app/?pKey=3993662177387837&focus=photo\n75% https://www.mapillary.com/app/?pKey=894636927817235&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4319943,
+            52.478352597
+          ],
+          [
+            13.43180875,
+            52.478329598
+          ],
+          [
+            13.4316232,
+            52.478306597
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644573/4",
+      "properties": {
+        "name": "way/764644573 bike_lane",
+        "osm_id": "way/764644573",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.646,
+        "conf_score": 0.97,
+        "n_imgs": 68,
+        "min_date": "2016-02-28T08:49:28+00:00",
+        "max_date": "2026-08-02T10:09:59+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.7,
+        "img_25": "927744464734173",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=927744464734173&focus=photo",
+        "img_50": "1588564069522960",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1588564069522960&focus=photo",
+        "img_75": "338289508710631",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=338289508710631&focus=photo",
+        "img_ids": "927744464734173, 1588564069522960, 338289508710631",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=927744464734173&focus=photo\n50% https://www.mapillary.com/app/?pKey=1588564069522960&focus=photo\n75% https://www.mapillary.com/app/?pKey=338289508710631&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.431617347,
+            52.478324208
+          ],
+          [
+            13.431802897,
+            52.478347209
+          ],
+          [
+            13.431988447,
+            52.478370208
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644577/1",
+      "properties": {
+        "name": "way/764644577 road",
+        "osm_id": "way/764644577",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.066,
+        "conf_score": 1.0,
+        "n_imgs": 18,
+        "min_date": "2016-02-28T08:49:15+00:00",
+        "max_date": "2026-07-24T14:21:34+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 40.9,
+        "img_25": "949330389172226",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=949330389172226&focus=photo",
+        "img_50": "1645230858996441",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1645230858996441&focus=photo",
+        "img_75": "232078398688783",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=232078398688783&focus=photo",
+        "img_ids": "949330389172226, 1645230858996441, 232078398688783",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=949330389172226&focus=photo\n50% https://www.mapillary.com/app/?pKey=1645230858996441&focus=photo\n75% https://www.mapillary.com/app/?pKey=232078398688783&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4325843,
+            52.478424197
+          ],
+          [
+            13.4325476,
+            52.478419697
+          ],
+          [
+            13.432387647,
+            52.478400288
+          ],
+          [
+            13.4322023,
+            52.478377797
+          ],
+          [
+            13.432190979,
+            52.478376426
+          ],
+          [
+            13.4319943,
+            52.478352597
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/764644577/4",
+      "properties": {
+        "name": "way/764644577 bike_lane",
+        "osm_id": "way/764644577",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.667,
+        "conf_score": 1.0,
+        "n_imgs": 130,
+        "min_date": "2016-02-28T08:49:20+00:00",
+        "max_date": "2026-08-02T10:09:51+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 40.9,
+        "img_25": "1363692227359580",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1363692227359580&focus=photo",
+        "img_50": "2123148324697086",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2123148324697086&focus=photo",
+        "img_75": "339044678617661",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=339044678617661&focus=photo",
+        "img_ids": "1363692227359580, 2123148324697086, 339044678617661",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1363692227359580&focus=photo\n50% https://www.mapillary.com/app/?pKey=2123148324697086&focus=photo\n75% https://www.mapillary.com/app/?pKey=339044678617661&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.431988574,
+            52.478370224
+          ],
+          [
+            13.432185253,
+            52.478394052
+          ],
+          [
+            13.43219657,
+            52.478395423
+          ],
+          [
+            13.432381913,
+            52.478417914
+          ],
+          [
+            13.432541837,
+            52.478437319
+          ],
+          [
+            13.432578508,
+            52.478441816
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128167/1",
+      "properties": {
+        "name": "way/782128167 road",
+        "osm_id": "way/782128167",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.872,
+        "conf_score": 0.786,
+        "n_imgs": 10,
+        "min_date": "2020-07-14T15:37:48+00:00",
+        "max_date": "2020-09-25T16:02:08+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.0,
+        "img_25": "764505117598181",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=764505117598181&focus=photo",
+        "img_50": "971402493632378",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=971402493632378&focus=photo",
+        "img_75": "504062750943353",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=504062750943353&focus=photo",
+        "img_ids": "764505117598181, 971402493632378, 504062750943353",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=764505117598181&focus=photo\n50% https://www.mapillary.com/app/?pKey=971402493632378&focus=photo\n75% https://www.mapillary.com/app/?pKey=504062750943353&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4293824,
+            52.478023597
+          ],
+          [
+            13.4292019,
+            52.478000648
+          ],
+          [
+            13.4290214,
+            52.477977697
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128167/4",
+      "properties": {
+        "name": "way/782128167 bike_lane",
+        "osm_id": "way/782128167",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.73,
+        "conf_score": 0.908,
+        "n_imgs": 54,
+        "min_date": "2016-02-28T08:49:56+00:00",
+        "max_date": "2026-08-02T10:10:50+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 25.0,
+        "img_25": "27507973388902569",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=27507973388902569&focus=photo",
+        "img_50": "1662080084889249",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1662080084889249&focus=photo",
+        "img_75": "772286586765335",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=772286586765335&focus=photo",
+        "img_ids": "27507973388902569, 1662080084889249, 772286586765335",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=27507973388902569&focus=photo\n50% https://www.mapillary.com/app/?pKey=1662080084889249&focus=photo\n75% https://www.mapillary.com/app/?pKey=772286586765335&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.429015402,
+            52.47799529
+          ],
+          [
+            13.429195902,
+            52.47801824
+          ],
+          [
+            13.429376402,
+            52.47804119
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128168/1",
+      "properties": {
+        "name": "way/782128168 road",
+        "osm_id": "way/782128168",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.59,
+        "conf_score": 0.929,
+        "n_imgs": 11,
+        "min_date": "2016-02-28T08:49:52+00:00",
+        "max_date": "2021-12-13T12:19:50+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 22.0,
+        "img_25": "220629032865067",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=220629032865067&focus=photo",
+        "img_50": "298741268384413",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=298741268384413&focus=photo",
+        "img_75": "312526447106218",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=312526447106218&focus=photo",
+        "img_ids": "220629032865067, 298741268384413, 312526447106218",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=220629032865067&focus=photo\n50% https://www.mapillary.com/app/?pKey=298741268384413&focus=photo\n75% https://www.mapillary.com/app/?pKey=312526447106218&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4296988,
+            52.478063797
+          ],
+          [
+            13.4295406,
+            52.478043698
+          ],
+          [
+            13.4293824,
+            52.478023597
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128168/4",
+      "properties": {
+        "name": "way/782128168 bike_lane",
+        "osm_id": "way/782128168",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.646,
+        "conf_score": 1.0,
+        "n_imgs": 50,
+        "min_date": "2016-02-28T08:49:53+00:00",
+        "max_date": "2026-08-02T10:10:44+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 22.0,
+        "img_25": "1495374064173485",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1495374064173485&focus=photo",
+        "img_50": "139410154880447",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=139410154880447&focus=photo",
+        "img_75": "1399943740374688",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1399943740374688&focus=photo",
+        "img_ids": "1495374064173485, 139410154880447, 1399943740374688",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1495374064173485&focus=photo\n50% https://www.mapillary.com/app/?pKey=139410154880447&focus=photo\n75% https://www.mapillary.com/app/?pKey=1399943740374688&focus=photo"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.429376406,
+              52.478041191
+            ],
+            [
+              13.429534606,
+              52.478061291
+            ]
+          ],
+          [
+            [
+              13.429534606,
+              52.478061291
+            ],
+            [
+              13.429692807,
+              52.478081391
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128169/4",
+      "properties": {
+        "name": "way/782128169 bike_lane",
+        "osm_id": "way/782128169",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.368,
+        "conf_score": 1.0,
+        "n_imgs": 53,
+        "min_date": "2016-02-28T08:48:44+00:00",
+        "max_date": "2026-08-02T10:09:29+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-24T20:32:24",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 14.0,
+        "img_50": "515889662938120",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=515889662938120&focus=photo",
+        "img_ids": "515889662938120",
+        "description": "pred asphalt / excellent (OSM asphalt / good, surface same, smoothness differs)\n50% https://www.mapillary.com/app/?pKey=515889662938120&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.432911413,
+            52.478478768
+          ],
+          [
+            13.433117013,
+            52.478479168
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128177/4",
+      "properties": {
+        "name": "way/782128177 bike_lane",
+        "osm_id": "way/782128177",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.577,
+        "conf_score": 1.0,
+        "n_imgs": 9,
+        "min_date": "2019-07-18T18:05:28+00:00",
+        "max_date": "2026-09-04T07:20:44+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.7,
+        "img_50": "1643542963627613",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1643542963627613&focus=photo",
+        "img_ids": "1643542963627613",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1643542963627613&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.427371654,
+            52.477665399
+          ],
+          [
+            13.427203654,
+            52.477644199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/782128179/4",
+      "properties": {
+        "name": "way/782128179 bike_lane",
+        "osm_id": "way/782128179",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.756,
+        "conf_score": 1.0,
+        "n_imgs": 11,
+        "min_date": "2020-01-05T10:56:00+00:00",
+        "max_date": "2026-09-04T07:20:42+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.2,
+        "img_50": "190460162927265",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=190460162927265&focus=photo",
+        "img_ids": "190460162927265",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=190460162927265&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.427146228,
+            52.477636996
+          ],
+          [
+            13.426984628,
+            52.477616696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/816236475/1",
+      "properties": {
+        "name": "way/816236475 road",
+        "osm_id": "way/816236475",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Kienitzer Straße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.373,
+        "conf_score": 1.0,
+        "n_imgs": 15,
+        "min_date": "2019-06-01T16:13:55+00:00",
+        "max_date": "2023-04-25T09:12:12+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 23.3,
+        "img_25": "348080019989748",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=348080019989748&focus=photo",
+        "img_50": "580879224108402",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=580879224108402&focus=photo",
+        "img_75": "492902799604580",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=492902799604580&focus=photo",
+        "img_ids": "348080019989748, 580879224108402, 492902799604580",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=348080019989748&focus=photo\n50% https://www.mapillary.com/app/?pKey=580879224108402&focus=photo\n75% https://www.mapillary.com/app/?pKey=492902799604580&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4268072,
+            52.476094397
+          ],
+          [
+            13.4268838,
+            52.476102497
+          ],
+          [
+            13.4269648,
+            52.476110997
+          ],
+          [
+            13.426976419,
+            52.476112211
+          ],
+          [
+            13.427028,
+            52.476117597
+          ],
+          [
+            13.427145,
+            52.476132097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/816236475/5",
+      "properties": {
+        "name": "way/816236475 bike_lane",
+        "osm_id": "way/816236475",
+        "part_id": 5,
+        "road_type": "bike_lane",
+        "highway": "residential",
+        "osm_name": "Kienitzer Straße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.933,
+        "conf_score": 1.0,
+        "n_imgs": 5,
+        "min_date": "2023-04-25T09:12:04+00:00",
+        "max_date": "2026-09-10T12:07:52+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 23.3,
+        "img_25": "714485630981897",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=714485630981897&focus=photo",
+        "img_50": "966599849793933",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=966599849793933&focus=photo",
+        "img_75": "564457682342490",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=564457682342490&focus=photo",
+        "img_ids": "714485630981897, 966599849793933, 564457682342490",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=714485630981897&focus=photo\n50% https://www.mapillary.com/app/?pKey=966599849793933&focus=photo\n75% https://www.mapillary.com/app/?pKey=564457682342490&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.426802181,
+            52.476112104
+          ],
+          [
+            13.426878781,
+            52.476120204
+          ],
+          [
+            13.426878818,
+            52.476120208
+          ],
+          [
+            13.426959818,
+            52.476128708
+          ],
+          [
+            13.426971461,
+            52.476129924
+          ],
+          [
+            13.427022594,
+            52.476135264
+          ],
+          [
+            13.427139149,
+            52.476149709
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/822681385/1",
+      "properties": {
+        "name": "way/822681385 road",
+        "osm_id": "way/822681385",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.081,
+        "conf_score": 1.0,
+        "n_imgs": 6,
+        "min_date": "2020-01-05T10:57:02+00:00",
+        "max_date": "2026-09-17T15:27:34+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.5,
+        "img_50": "134468785952824",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=134468785952824&focus=photo",
+        "img_ids": "134468785952824",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=134468785952824&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4327332,
+            52.478357097
+          ],
+          [
+            13.432877,
+            52.478373997
+          ],
+          [
+            13.4329132,
+            52.478378197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/822681385/4",
+      "properties": {
+        "name": "way/822681385 bike_lane",
+        "osm_id": "way/822681385",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.721,
+        "conf_score": 1.0,
+        "n_imgs": 14,
+        "min_date": "2019-07-18T18:06:15+00:00",
+        "max_date": "2026-09-17T15:27:36+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-05-08T08:39:48",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.4,
+        "img_50": "287065926461987",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=287065926461987&focus=photo",
+        "img_ids": "287065926461987",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=287065926461987&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.432918692,
+            52.478360543
+          ],
+          [
+            13.432882526,
+            52.478356347
+          ],
+          [
+            13.43273876,
+            52.478339451
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/827928740/1",
+      "properties": {
+        "name": "way/827928740 road",
+        "osm_id": "way/827928740",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.678,
+        "conf_score": 1.0,
+        "n_imgs": 54,
+        "min_date": "2016-02-28T08:50:31+00:00",
+        "max_date": "2026-04-03T12:20:08+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-12T11:22:11",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 35.6,
+        "img_25": "2939394086325364",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=2939394086325364&focus=photo",
+        "img_50": "367501011692007",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=367501011692007&focus=photo",
+        "img_75": "1094122577780700",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1094122577780700&focus=photo",
+        "img_ids": "2939394086325364, 367501011692007, 1094122577780700",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=2939394086325364&focus=photo\n50% https://www.mapillary.com/app/?pKey=367501011692007&focus=photo\n75% https://www.mapillary.com/app/?pKey=1094122577780700&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4256559,
+            52.477498497
+          ],
+          [
+            13.4257213,
+            52.477505897
+          ],
+          [
+            13.425913451,
+            52.477527793
+          ],
+          [
+            13.4259328,
+            52.477529997
+          ],
+          [
+            13.4259974,
+            52.477538697
+          ],
+          [
+            13.4261682,
+            52.477564997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/827928740/4",
+      "properties": {
+        "name": "way/827928740 bike_lane",
+        "osm_id": "way/827928740",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.594,
+        "conf_score": 1.0,
+        "n_imgs": 42,
+        "min_date": "2019-07-18T18:04:14+00:00",
+        "max_date": "2026-04-03T12:20:12+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-12T11:22:11",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 35.7,
+        "img_25": "1850617271759857",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1850617271759857&focus=photo",
+        "img_50": "786573506263675",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=786573506263675&focus=photo",
+        "img_75": "1031850164498326",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1031850164498326&focus=photo",
+        "img_ids": "1850617271759857, 786573506263675, 1031850164498326",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1850617271759857&focus=photo\n50% https://www.mapillary.com/app/?pKey=786573506263675&focus=photo\n75% https://www.mapillary.com/app/?pKey=1031850164498326&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.426175395,
+            52.477547573
+          ],
+          [
+            13.426004595,
+            52.477521273
+          ],
+          [
+            13.426003737,
+            52.477521149
+          ],
+          [
+            13.425939137,
+            52.477512449
+          ],
+          [
+            13.425938196,
+            52.477512332
+          ],
+          [
+            13.425918847,
+            52.477510127
+          ],
+          [
+            13.425726696,
+            52.477488232
+          ],
+          [
+            13.42572666,
+            52.477488228
+          ],
+          [
+            13.42566126,
+            52.477480828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/827928740/5",
+      "properties": {
+        "name": "way/827928740 bike_lane",
+        "osm_id": "way/827928740",
+        "part_id": 5,
+        "road_type": "bike_lane",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.691,
+        "conf_score": 1.0,
+        "n_imgs": 73,
+        "min_date": "2016-02-28T08:50:30+00:00",
+        "max_date": "2026-07-24T14:24:00+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-12T11:22:11",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 35.5,
+        "img_25": "1302682524668328",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1302682524668328&focus=photo",
+        "img_50": "1876658869610818",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1876658869610818&focus=photo",
+        "img_75": "323630795943792",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=323630795943792&focus=photo",
+        "img_ids": "1302682524668328, 1876658869610818, 323630795943792",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1302682524668328&focus=photo\n50% https://www.mapillary.com/app/?pKey=1876658869610818&focus=photo\n75% https://www.mapillary.com/app/?pKey=323630795943792&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.42565054,
+            52.477516167
+          ],
+          [
+            13.425715922,
+            52.477523565
+          ],
+          [
+            13.425908055,
+            52.477545458
+          ],
+          [
+            13.425926932,
+            52.477547609
+          ],
+          [
+            13.425990632,
+            52.477556188
+          ],
+          [
+            13.426161005,
+            52.477582422
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/827929047/1",
+      "properties": {
+        "name": "way/827929047 cycleway",
+        "osm_id": "way/827929047",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.696,
+        "conf_score": 0.963,
+        "n_imgs": 176,
+        "min_date": "2017-03-18T16:21:41+00:00",
+        "max_date": "2026-07-13T16:03:32+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T22:29:51",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 36.6,
+        "img_25": "562936521354171",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=562936521354171&focus=photo",
+        "img_50": "5481698661901324",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=5481698661901324&focus=photo",
+        "img_75": "318388749689315",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=318388749689315&focus=photo",
+        "img_ids": "562936521354171, 5481698661901324, 318388749689315",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=562936521354171&focus=photo\n50% https://www.mapillary.com/app/?pKey=5481698661901324&focus=photo\n75% https://www.mapillary.com/app/?pKey=318388749689315&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4245653,
+            52.480492897
+          ],
+          [
+            13.4247109,
+            52.480530897
+          ],
+          [
+            13.424820206,
+            52.480543052
+          ],
+          [
+            13.4248413,
+            52.480545397
+          ],
+          [
+            13.4248669,
+            52.480548197
+          ],
+          [
+            13.4248722,
+            52.480548697
+          ],
+          [
+            13.4249084,
+            52.480552697
+          ],
+          [
+            13.4250314,
+            52.480632797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/827929050/1",
+      "properties": {
+        "name": "way/827929050 cycleway",
+        "osm_id": "way/827929050",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.38,
+        "conf_score": 0.969,
+        "n_imgs": 153,
+        "min_date": "2015-12-05T09:55:46+00:00",
+        "max_date": "2025-06-01T11:00:38+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": null,
+        "osm_tstamp": "2025-11-01T22:29:51",
+        "surface_match": "same",
+        "smoothness_match": "osm_missing",
+        "length_m": 45.6,
+        "img_25": "967476487774451",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=967476487774451&focus=photo",
+        "img_50": "1024940088488978",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1024940088488978&focus=photo",
+        "img_75": "601804649598569",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=601804649598569&focus=photo",
+        "img_ids": "967476487774451, 1024940088488978, 601804649598569",
+        "description": "pred asphalt / excellent (OSM asphalt / —, surface same, smoothness osm_missing)\n25% https://www.mapillary.com/app/?pKey=967476487774451&focus=photo\n50% https://www.mapillary.com/app/?pKey=1024940088488978&focus=photo\n75% https://www.mapillary.com/app/?pKey=601804649598569&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4249884,
+            52.480762097
+          ],
+          [
+            13.4248228,
+            52.480814397
+          ],
+          [
+            13.4247866,
+            52.480810197
+          ],
+          [
+            13.424786104,
+            52.480810142
+          ],
+          [
+            13.424565952,
+            52.48078547
+          ],
+          [
+            13.4243458,
+            52.480760797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/849599091/1",
+      "properties": {
+        "name": "way/849599091 road",
+        "osm_id": "way/849599091",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.797,
+        "conf_score": 0.994,
+        "n_imgs": 128,
+        "min_date": "2016-02-06T12:21:59+00:00",
+        "max_date": "2025-10-31T10:29:57+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 59.0,
+        "img_25": "291907545947925",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=291907545947925&focus=photo",
+        "img_50": "464129158193330",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=464129158193330&focus=photo",
+        "img_75": "319242406235159",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=319242406235159&focus=photo",
+        "img_ids": "291907545947925, 464129158193330, 319242406235159",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=291907545947925&focus=photo\n50% https://www.mapillary.com/app/?pKey=464129158193330&focus=photo\n75% https://www.mapillary.com/app/?pKey=319242406235159&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4264117,
+            52.477008497
+          ],
+          [
+            13.4264431,
+            52.476938497
+          ],
+          [
+            13.426486135,
+            52.476837767
+          ],
+          [
+            13.426559174,
+            52.476666809
+          ],
+          [
+            13.4266207,
+            52.476522797
+          ],
+          [
+            13.4266325,
+            52.476495897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/849599091/4",
+      "properties": {
+        "name": "way/849599091 bike_lane",
+        "osm_id": "way/849599091",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.862,
+        "conf_score": 1.0,
+        "n_imgs": 17,
+        "min_date": "2019-07-20T12:01:40+00:00",
+        "max_date": "2026-07-22T09:41:00+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 59.0,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.426530687,
+              52.476662271
+            ],
+            [
+              13.426457648,
+              52.476833229
+            ],
+            [
+              13.426414658,
+              52.476933853
+            ],
+            [
+              13.426383305,
+              52.477003748
+            ]
+          ],
+          [
+            [
+              13.426604062,
+              52.476491246
+            ],
+            [
+              13.426592262,
+              52.476518146
+            ],
+            [
+              13.426592213,
+              52.476518259
+            ],
+            [
+              13.426530687,
+              52.476662271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/849599092/1",
+      "properties": {
+        "name": "way/849599092 road",
+        "osm_id": "way/849599092",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.646,
+        "conf_score": 1.0,
+        "n_imgs": 25,
+        "min_date": "2016-03-04T12:53:36+00:00",
+        "max_date": "2025-10-31T10:29:45+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.2,
+        "img_50": "434379261555432",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=434379261555432&focus=photo",
+        "img_ids": "434379261555432",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=434379261555432&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4263503,
+            52.477111397
+          ],
+          [
+            13.4263793,
+            52.477064797
+          ],
+          [
+            13.426403,
+            52.477025897
+          ],
+          [
+            13.4264117,
+            52.477008497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/849599092/4",
+      "properties": {
+        "name": "way/849599092 bike_lane",
+        "osm_id": "way/849599092",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.931,
+        "conf_score": 1.0,
+        "n_imgs": 4,
+        "min_date": "2025-05-31T05:41:20+00:00",
+        "max_date": "2026-07-22T09:40:50+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.1,
+        "img_50": "1425621436061247",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1425621436061247&focus=photo",
+        "img_ids": "1425621436061247",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1425621436061247&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.426383542,
+            52.477003248
+          ],
+          [
+            13.426375099,
+            52.477020134
+          ],
+          [
+            13.426351742,
+            52.477058471
+          ],
+          [
+            13.426322779,
+            52.477105013
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/881132954/1",
+      "properties": {
+        "name": "way/881132954 road",
+        "osm_id": "way/881132954",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Reuterstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.836,
+        "conf_score": 0.972,
+        "n_imgs": 103,
+        "min_date": "2015-12-05T09:53:53+00:00",
+        "max_date": "2025-10-31T10:25:33+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2024-02-28T15:04:09",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 28.3,
+        "img_25": "317974306525287",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=317974306525287&focus=photo",
+        "img_50": "767294723955951",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=767294723955951&focus=photo",
+        "img_75": "1570568966607692",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1570568966607692&focus=photo",
+        "img_ids": "317974306525287, 767294723955951, 1570568966607692",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=317974306525287&focus=photo\n50% https://www.mapillary.com/app/?pKey=767294723955951&focus=photo\n75% https://www.mapillary.com/app/?pKey=1570568966607692&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4293082,
+            52.481582397
+          ],
+          [
+            13.4293518,
+            52.481461597
+          ],
+          [
+            13.429352869,
+            52.481458235
+          ],
+          [
+            13.4293642,
+            52.481422597
+          ],
+          [
+            13.4293875,
+            52.481332897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/881132954/4",
+      "properties": {
+        "name": "way/881132954 bike_lane",
+        "osm_id": "way/881132954",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "residential",
+        "osm_name": "Reuterstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.258,
+        "conf_score": 0.958,
+        "n_imgs": 35,
+        "min_date": "2020-04-18T11:36:59+00:00",
+        "max_date": "2024-05-23T17:05:31+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2024-02-28T15:04:09",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 28.2,
+        "img_ids": "",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              13.429323965,
+              52.481454808
+            ],
+            [
+              13.429322967,
+              52.481457948
+            ],
+            [
+              13.429279446,
+              52.481578528
+            ]
+          ],
+          [
+            [
+              13.42935842,
+              52.48133008
+            ],
+            [
+              13.4293352,
+              52.481419474
+            ],
+            [
+              13.429323965,
+              52.481454808
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/946438663/1",
+      "properties": {
+        "name": "way/946438663 footway",
+        "osm_id": "way/946438663",
+        "part_id": 1,
+        "road_type": "footway",
+        "highway": "footway",
+        "osm_name": null,
+        "pred_surface": "sett",
+        "pred_smoothness": "intermediate",
+        "quali_pred": 3.209,
+        "conf_score": 0.667,
+        "n_imgs": 18,
+        "min_date": "2017-09-19T08:56:32+00:00",
+        "max_date": "2024-07-26T04:59:04+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2021-05-24T11:48:14",
+        "surface_match": "differs",
+        "smoothness_match": "same",
+        "length_m": 29.9,
+        "img_25": "463145901435369",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=463145901435369&focus=photo",
+        "img_50": "262111963228362",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=262111963228362&focus=photo",
+        "img_75": "1042599543573514",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1042599543573514&focus=photo",
+        "img_ids": "463145901435369, 262111963228362, 1042599543573514",
+        "description": "pred sett / intermediate (OSM paving_stones / intermediate, surface differs, smoothness same)\n25% https://www.mapillary.com/app/?pKey=463145901435369&focus=photo\n50% https://www.mapillary.com/app/?pKey=262111963228362&focus=photo\n75% https://www.mapillary.com/app/?pKey=1042599543573514&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4291165,
+            52.477270097
+          ],
+          [
+            13.4291565,
+            52.477156397
+          ],
+          [
+            13.42916269,
+            52.477138753
+          ],
+          [
+            13.4291879,
+            52.477066897
+          ],
+          [
+            13.4292088,
+            52.477007397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/946438664/1",
+      "properties": {
+        "name": "way/946438664 footway",
+        "osm_id": "way/946438664",
+        "part_id": 1,
+        "road_type": "footway",
+        "highway": "footway",
+        "osm_name": null,
+        "pred_surface": "sett",
+        "pred_smoothness": "intermediate",
+        "quali_pred": 3.049,
+        "conf_score": 0.958,
+        "n_imgs": 29,
+        "min_date": "2017-09-19T08:56:44+00:00",
+        "max_date": "2024-07-26T04:58:08+00:00",
+        "osm_surface": "sett",
+        "osm_surface_class": "sett",
+        "osm_smoothness": "bad",
+        "osm_tstamp": "2025-08-31T17:15:29",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 41.5,
+        "img_25": "1019977908824666",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1019977908824666&focus=photo",
+        "img_50": "2554488504857591",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2554488504857591&focus=photo",
+        "img_75": "550604497264258",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=550604497264258&focus=photo",
+        "img_ids": "1019977908824666, 2554488504857591, 550604497264258",
+        "description": "pred sett / intermediate (OSM sett / bad, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1019977908824666&focus=photo\n50% https://www.mapillary.com/app/?pKey=2554488504857591&focus=photo\n75% https://www.mapillary.com/app/?pKey=550604497264258&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4292088,
+            52.477007397
+          ],
+          [
+            13.42922,
+            52.476984297
+          ],
+          [
+            13.429254206,
+            52.476886399
+          ],
+          [
+            13.429296644,
+            52.476764939
+          ],
+          [
+            13.4293048,
+            52.476741597
+          ],
+          [
+            13.4293108,
+            52.476705097
+          ],
+          [
+            13.4293313,
+            52.476642697
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/946438665/1",
+      "properties": {
+        "name": "way/946438665 path",
+        "osm_id": "way/946438665",
+        "part_id": 1,
+        "road_type": "path",
+        "highway": "path",
+        "osm_name": null,
+        "pred_surface": "paving_stones",
+        "pred_smoothness": "good",
+        "quali_pred": 2.198,
+        "conf_score": 0.741,
+        "n_imgs": 115,
+        "min_date": "2020-07-01T09:55:06+00:00",
+        "max_date": "2024-07-26T04:58:00+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T22:32:03",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 85.4,
+        "img_25": "318018129919447",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=318018129919447&focus=photo",
+        "img_50": "224007187142397",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=224007187142397&focus=photo",
+        "img_75": "777128423196920",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=777128423196920&focus=photo",
+        "img_ids": "318018129919447, 224007187142397, 777128423196920",
+        "description": "pred paving_stones / good (OSM paving_stones / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=318018129919447&focus=photo\n50% https://www.mapillary.com/app/?pKey=224007187142397&focus=photo\n75% https://www.mapillary.com/app/?pKey=777128423196920&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4293313,
+            52.476642697
+          ],
+          [
+            13.429381004,
+            52.476492218
+          ],
+          [
+            13.4294293,
+            52.476345997
+          ],
+          [
+            13.429430708,
+            52.476341738
+          ],
+          [
+            13.4294723,
+            52.476215897
+          ],
+          [
+            13.429480427,
+            52.476191261
+          ],
+          [
+            13.429530066,
+            52.476040773
+          ],
+          [
+            13.4295419,
+            52.476004897
+          ],
+          [
+            13.4295798,
+            52.475890297
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814960/1",
+      "properties": {
+        "name": "way/959814960 cycleway",
+        "osm_id": "way/959814960",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.779,
+        "conf_score": 0.444,
+        "n_imgs": 263,
+        "min_date": "2016-05-05T10:47:50+00:00",
+        "max_date": "2026-09-10T12:09:49+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2025-11-01T22:29:51",
+        "surface_match": "differs",
+        "smoothness_match": "differs",
+        "length_m": 69.4,
+        "img_25": "1074056091048442",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1074056091048442&focus=photo",
+        "img_50": "1210073590268557",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1210073590268557&focus=photo",
+        "img_75": "872107780006602",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=872107780006602&focus=photo",
+        "img_ids": "1074056091048442, 1210073590268557, 872107780006602",
+        "description": "pred asphalt / good (OSM paving_stones / intermediate, surface differs, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1074056091048442&focus=photo\n50% https://www.mapillary.com/app/?pKey=1210073590268557&focus=photo\n75% https://www.mapillary.com/app/?pKey=872107780006602&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4250925,
+            52.481195197
+          ],
+          [
+            13.4250811,
+            52.481336197
+          ],
+          [
+            13.425079841,
+            52.481350962
+          ],
+          [
+            13.425066561,
+            52.481506707
+          ],
+          [
+            13.42505328,
+            52.481662452
+          ],
+          [
+            13.42504,
+            52.481818197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814962/1",
+      "properties": {
+        "name": "way/959814962 cycleway",
+        "osm_id": "way/959814962",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "paving_stones",
+        "pred_smoothness": "good",
+        "quali_pred": 1.899,
+        "conf_score": 0.814,
+        "n_imgs": 36,
+        "min_date": "2016-05-05T10:47:27+00:00",
+        "max_date": "2026-09-10T12:09:34+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2025-11-01T22:29:51",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 24.0,
+        "img_25": "1411410624233031",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1411410624233031&focus=photo",
+        "img_50": "1622058996144939",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1622058996144939&focus=photo",
+        "img_75": "2175625039664520",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=2175625039664520&focus=photo",
+        "img_ids": "1411410624233031, 1622058996144939, 2175625039664520",
+        "description": "pred paving_stones / good (OSM paving_stones / intermediate, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1411410624233031&focus=photo\n50% https://www.mapillary.com/app/?pKey=1622058996144939&focus=photo\n75% https://www.mapillary.com/app/?pKey=2175625039664520&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4250952,
+            52.480993697
+          ],
+          [
+            13.4251425,
+            52.481026097
+          ],
+          [
+            13.425123813,
+            52.481089297
+          ],
+          [
+            13.4250925,
+            52.481195197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814963/1",
+      "properties": {
+        "name": "way/959814963 road",
+        "osm_id": "way/959814963",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.665,
+        "conf_score": 1.0,
+        "n_imgs": 42,
+        "min_date": "2016-04-23T14:51:46+00:00",
+        "max_date": "2025-11-03T12:08:04+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 24.0,
+        "img_25": "134537866307668",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=134537866307668&focus=photo",
+        "img_50": "807374367192879",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=807374367192879&focus=photo",
+        "img_75": "520799618926174",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=520799618926174&focus=photo",
+        "img_ids": "134537866307668, 807374367192879, 520799618926174",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=134537866307668&focus=photo\n50% https://www.mapillary.com/app/?pKey=807374367192879&focus=photo\n75% https://www.mapillary.com/app/?pKey=520799618926174&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.424924,
+            52.480974197
+          ],
+          [
+            13.4249562,
+            52.480868147
+          ],
+          [
+            13.4249884,
+            52.480762097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814963/4",
+      "properties": {
+        "name": "way/959814963 bike_lane",
+        "osm_id": "way/959814963",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.622,
+        "conf_score": 0.944,
+        "n_imgs": 88,
+        "min_date": "2017-05-31T14:49:00+00:00",
+        "max_date": "2026-07-22T09:39:06+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 24.0,
+        "img_25": "213746758142315",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=213746758142315&focus=photo",
+        "img_50": "1050464869805026",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1050464869805026&focus=photo",
+        "img_75": "26223884853913496",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=26223884853913496&focus=photo",
+        "img_ids": "213746758142315, 1050464869805026, 26223884853913496",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=213746758142315&focus=photo\n50% https://www.mapillary.com/app/?pKey=1050464869805026&focus=photo\n75% https://www.mapillary.com/app/?pKey=26223884853913496&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.424959451,
+            52.480758819
+          ],
+          [
+            13.424927251,
+            52.480864869
+          ],
+          [
+            13.42489505,
+            52.480970919
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814964/1",
+      "properties": {
+        "name": "way/959814964 road",
+        "osm_id": "way/959814964",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.436,
+        "conf_score": 0.898,
+        "n_imgs": 33,
+        "min_date": "2016-04-23T14:51:40+00:00",
+        "max_date": "2026-07-13T16:04:12+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 22.3,
+        "img_25": "1233795617031848",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1233795617031848&focus=photo",
+        "img_50": "2905221526383093",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=2905221526383093&focus=photo",
+        "img_75": "1622786859182616",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1622786859182616&focus=photo",
+        "img_ids": "1233795617031848, 2905221526383093, 1622786859182616",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1233795617031848&focus=photo\n50% https://www.mapillary.com/app/?pKey=2905221526383093&focus=photo\n75% https://www.mapillary.com/app/?pKey=1622786859182616&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4251568,
+            52.480796997
+          ],
+          [
+            13.425126,
+            52.480895347
+          ],
+          [
+            13.4250952,
+            52.480993697
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814964/4",
+      "properties": {
+        "name": "way/959814964 bike_lane",
+        "osm_id": "way/959814964",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.091,
+        "conf_score": 1.0,
+        "n_imgs": 94,
+        "min_date": "2019-03-24T10:42:10+00:00",
+        "max_date": "2026-07-13T16:04:10+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 22.3,
+        "img_25": "2002081747042409",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=2002081747042409&focus=photo",
+        "img_50": "285966374306310",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=285966374306310&focus=photo",
+        "img_75": "224204872804257",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=224204872804257&focus=photo",
+        "img_ids": "2002081747042409, 285966374306310, 224204872804257",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=2002081747042409&focus=photo\n50% https://www.mapillary.com/app/?pKey=285966374306310&focus=photo\n75% https://www.mapillary.com/app/?pKey=224204872804257&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.425124119,
+            52.480997075
+          ],
+          [
+            13.425154919,
+            52.480898725
+          ],
+          [
+            13.425185719,
+            52.480800375
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814965/1",
+      "properties": {
+        "name": "way/959814965 road",
+        "osm_id": "way/959814965",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.496,
+        "conf_score": 1.0,
+        "n_imgs": 38,
+        "min_date": "2015-12-05T09:58:58+00:00",
+        "max_date": "2026-07-22T09:39:16+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 11.8,
+        "img_50": "921425708640379",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=921425708640379&focus=photo",
+        "img_ids": "921425708640379",
+        "description": "pred asphalt / excellent (OSM asphalt / good, surface same, smoothness differs)\n50% https://www.mapillary.com/app/?pKey=921425708640379&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4250314,
+            52.480632797
+          ],
+          [
+            13.4250665,
+            52.480528897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814965/4",
+      "properties": {
+        "name": "way/959814965 bike_lane",
+        "osm_id": "way/959814965",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.642,
+        "conf_score": 1.0,
+        "n_imgs": 13,
+        "min_date": "2020-03-14T22:53:56+00:00",
+        "max_date": "2026-03-05T16:18:57+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.8,
+        "img_50": "468602440900190",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=468602440900190&focus=photo",
+        "img_ids": "468602440900190",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=468602440900190&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.425037664,
+            52.480525265
+          ],
+          [
+            13.425002564,
+            52.480629165
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814966/1",
+      "properties": {
+        "name": "way/959814966 road",
+        "osm_id": "way/959814966",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.793,
+        "conf_score": 1.0,
+        "n_imgs": 48,
+        "min_date": "2016-05-05T10:46:34+00:00",
+        "max_date": "2026-07-13T16:03:54+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.5,
+        "img_50": "454577219781832",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=454577219781832&focus=photo",
+        "img_ids": "454577219781832",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=454577219781832&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4252344,
+            52.480549397
+          ],
+          [
+            13.4251997,
+            52.480659997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959814966/4",
+      "properties": {
+        "name": "way/959814966 bike_lane",
+        "osm_id": "way/959814966",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.779,
+        "conf_score": 0.985,
+        "n_imgs": 65,
+        "min_date": "2016-05-05T10:47:09+00:00",
+        "max_date": "2026-09-10T12:09:26+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2025-11-01T21:47:46",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 12.5,
+        "img_50": "325048813267341",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=325048813267341&focus=photo",
+        "img_ids": "325048813267341",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=325048813267341&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.425228617,
+            52.480663381
+          ],
+          [
+            13.425263317,
+            52.480552781
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959902783/1",
+      "properties": {
+        "name": "way/959902783 cycleway",
+        "osm_id": "way/959902783",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.727,
+        "conf_score": 0.474,
+        "n_imgs": 309,
+        "min_date": "2017-05-31T14:48:06+00:00",
+        "max_date": "2025-11-03T12:07:38+00:00",
+        "osm_surface": "paving_stones",
+        "osm_surface_class": "paving_stones",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2025-11-01T22:29:51",
+        "surface_match": "differs",
+        "smoothness_match": "differs",
+        "length_m": 117.9,
+        "img_25": "807702301977993",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=807702301977993&focus=photo",
+        "img_50": "479114863167940",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=479114863167940&focus=photo",
+        "img_75": "3866987370278674",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=3866987370278674&focus=photo",
+        "img_ids": "807702301977993, 479114863167940, 3866987370278674",
+        "description": "pred asphalt / good (OSM paving_stones / intermediate, surface differs, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=807702301977993&focus=photo\n50% https://www.mapillary.com/app/?pKey=479114863167940&focus=photo\n75% https://www.mapillary.com/app/?pKey=3866987370278674&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4246902,
+            52.481996597
+          ],
+          [
+            13.4247028,
+            52.481870397
+          ],
+          [
+            13.424707047,
+            52.48182039
+          ],
+          [
+            13.4247144,
+            52.481733797
+          ],
+          [
+            13.424723663,
+            52.481644176
+          ],
+          [
+            13.4247304,
+            52.481578997
+          ],
+          [
+            13.424742491,
+            52.481468042
+          ],
+          [
+            13.4247598,
+            52.481309197
+          ],
+          [
+            13.424763841,
+            52.481292062
+          ],
+          [
+            13.4247818,
+            52.481215897
+          ],
+          [
+            13.424812898,
+            52.481118168
+          ],
+          [
+            13.4248519,
+            52.480995597
+          ],
+          [
+            13.4248538,
+            52.480989597
+          ],
+          [
+            13.424924,
+            52.480974197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/964589591/1",
+      "properties": {
+        "name": "way/964589591 road",
+        "osm_id": "way/964589591",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.783,
+        "conf_score": 1.0,
+        "n_imgs": 13,
+        "min_date": "2019-07-18T18:06:19+00:00",
+        "max_date": "2026-08-02T10:06:23+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 17.5,
+        "img_25": "342133140863842",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=342133140863842&focus=photo",
+        "img_50": "1437326441744715",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1437326441744715&focus=photo",
+        "img_75": "2607440016341171",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=2607440016341171&focus=photo",
+        "img_ids": "342133140863842, 1437326441744715, 2607440016341171",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=342133140863842&focus=photo\n50% https://www.mapillary.com/app/?pKey=1437326441744715&focus=photo\n75% https://www.mapillary.com/app/?pKey=2607440016341171&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4334697,
+            52.478450897
+          ],
+          [
+            13.4333889,
+            52.478442497
+          ],
+          [
+            13.4332134,
+            52.478435397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/964589591/4",
+      "properties": {
+        "name": "way/964589591 bike_lane",
+        "osm_id": "way/964589591",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.409,
+        "conf_score": 1.0,
+        "n_imgs": 47,
+        "min_date": "2016-02-28T08:48:41+00:00",
+        "max_date": "2026-08-02T10:09:21+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-08-02T21:06:53",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 17.3,
+        "img_25": "4122373534486569",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=4122373534486569&focus=photo",
+        "img_50": "560136028286838",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=560136028286838&focus=photo",
+        "img_75": "1061072671102556",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1061072671102556&focus=photo",
+        "img_ids": "4122373534486569, 560136028286838, 1061072671102556",
+        "description": "pred asphalt / excellent (OSM asphalt / good, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=4122373534486569&focus=photo\n50% https://www.mapillary.com/app/?pKey=560136028286838&focus=photo\n75% https://www.mapillary.com/app/?pKey=1061072671102556&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.433211459,
+            52.478453329
+          ],
+          [
+            13.433385452,
+            52.478460368
+          ],
+          [
+            13.433464763,
+            52.478468613
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/991688879/1",
+      "properties": {
+        "name": "way/991688879 road",
+        "osm_id": "way/991688879",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.823,
+        "conf_score": 0.983,
+        "n_imgs": 39,
+        "min_date": "2015-12-05T10:00:19+00:00",
+        "max_date": "2024-03-19T14:40:40+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 20.8,
+        "img_25": "5089156227790507",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=5089156227790507&focus=photo",
+        "img_50": "1045473302861202",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1045473302861202&focus=photo",
+        "img_75": "392853098501380",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=392853098501380&focus=photo",
+        "img_ids": "5089156227790507, 1045473302861202, 392853098501380",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=5089156227790507&focus=photo\n50% https://www.mapillary.com/app/?pKey=1045473302861202&focus=photo\n75% https://www.mapillary.com/app/?pKey=392853098501380&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4266666,
+            52.476417797
+          ],
+          [
+            13.426687,
+            52.476371097
+          ],
+          [
+            13.426706104,
+            52.476327348
+          ],
+          [
+            13.4267456,
+            52.476236897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/991688879/4",
+      "properties": {
+        "name": "way/991688879 bike_lane",
+        "osm_id": "way/991688879",
+        "part_id": 4,
+        "road_type": "bike_lane",
+        "highway": "secondary",
+        "osm_name": "Hermannstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.815,
+        "conf_score": 1.0,
+        "n_imgs": 24,
+        "min_date": "2020-10-11T11:36:28+00:00",
+        "max_date": "2026-09-04T07:19:54+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 20.8,
+        "img_25": "535728352285487",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=535728352285487&focus=photo",
+        "img_50": "1242714879979467",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1242714879979467&focus=photo",
+        "img_75": "1033628625880887",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1033628625880887&focus=photo",
+        "img_ids": "535728352285487, 1242714879979467, 1033628625880887",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=535728352285487&focus=photo\n50% https://www.mapillary.com/app/?pKey=1242714879979467&focus=photo\n75% https://www.mapillary.com/app/?pKey=1033628625880887&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.426717154,
+            52.476232266
+          ],
+          [
+            13.426677657,
+            52.476322716
+          ],
+          [
+            13.426658554,
+            52.476366465
+          ],
+          [
+            13.426638154,
+            52.476413164
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/991688880/1",
+      "properties": {
+        "name": "way/991688880 road",
+        "osm_id": "way/991688880",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Kienitzer Straße",
+        "pred_surface": "sett",
+        "pred_smoothness": "intermediate",
+        "quali_pred": 3.153,
+        "conf_score": 0.442,
+        "n_imgs": 26,
+        "min_date": "2020-11-12T11:11:05+00:00",
+        "max_date": "2026-07-26T08:45:01+00:00",
+        "osm_surface": "sett",
+        "osm_surface_class": "sett",
+        "osm_smoothness": "intermediate",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 33.7,
+        "img_25": "2846258795690180",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=2846258795690180&focus=photo",
+        "img_50": "1354366702079057",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1354366702079057&focus=photo",
+        "img_75": "1210553591206124",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1210553591206124&focus=photo",
+        "img_ids": "2846258795690180, 1354366702079057, 1210553591206124",
+        "description": "pred sett / intermediate (OSM sett / intermediate, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=2846258795690180&focus=photo\n50% https://www.mapillary.com/app/?pKey=1354366702079057&focus=photo\n75% https://www.mapillary.com/app/?pKey=1210553591206124&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4263161,
+            52.476052197
+          ],
+          [
+            13.426552,
+            52.476067397
+          ],
+          [
+            13.42656274,
+            52.476068521
+          ],
+          [
+            13.4265673,
+            52.476068997
+          ],
+          [
+            13.4266266,
+            52.476075597
+          ],
+          [
+            13.4266937,
+            52.476082597
+          ],
+          [
+            13.4268072,
+            52.476094397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1130869562/1",
+      "properties": {
+        "name": "way/1130869562 road",
+        "osm_id": "way/1130869562",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.45,
+        "conf_score": 1.0,
+        "n_imgs": 45,
+        "min_date": "2016-02-28T08:50:34+00:00",
+        "max_date": "2026-04-03T12:19:44+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-01-08T15:01:09",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 22.9,
+        "img_25": "180709997264712",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=180709997264712&focus=photo",
+        "img_50": "1320404906597729",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1320404906597729&focus=photo",
+        "img_75": "1198212990685905",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1198212990685905&focus=photo",
+        "img_ids": "180709997264712, 1320404906597729, 1198212990685905",
+        "description": "pred asphalt / excellent (OSM asphalt / excellent, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=180709997264712&focus=photo\n50% https://www.mapillary.com/app/?pKey=1320404906597729&focus=photo\n75% https://www.mapillary.com/app/?pKey=1198212990685905&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4253241,
+            52.477460797
+          ],
+          [
+            13.4254051,
+            52.477470197
+          ],
+          [
+            13.4254426,
+            52.477474597
+          ],
+          [
+            13.425489917,
+            52.477479919
+          ],
+          [
+            13.4255324,
+            52.477484697
+          ],
+          [
+            13.4256309,
+            52.477495697
+          ],
+          [
+            13.4256559,
+            52.477498497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1138261004/1",
+      "properties": {
+        "name": "way/1138261004 road",
+        "osm_id": "way/1138261004",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Herrfurthstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.541,
+        "conf_score": 1.0,
+        "n_imgs": 69,
+        "min_date": "2016-02-28T08:50:46+00:00",
+        "max_date": "2026-06-20T06:16:05+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "excellent",
+        "osm_tstamp": "2026-01-08T15:01:09",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 22.4,
+        "img_25": "1610969782627436",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1610969782627436&focus=photo",
+        "img_50": "350888176640421",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=350888176640421&focus=photo",
+        "img_75": "3654074264818452",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=3654074264818452&focus=photo",
+        "img_ids": "1610969782627436, 350888176640421, 3654074264818452",
+        "description": "pred asphalt / good (OSM asphalt / excellent, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1610969782627436&focus=photo\n50% https://www.mapillary.com/app/?pKey=350888176640421&focus=photo\n75% https://www.mapillary.com/app/?pKey=3654074264818452&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4241147,
+            52.477320097
+          ],
+          [
+            13.4241999,
+            52.477329997
+          ],
+          [
+            13.424276801,
+            52.477338943
+          ],
+          [
+            13.4244389,
+            52.477357797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1177629849/1",
+      "properties": {
+        "name": "way/1177629849 road",
+        "osm_id": "way/1177629849",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "residential",
+        "osm_name": "Reuterstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.825,
+        "conf_score": 0.696,
+        "n_imgs": 23,
+        "min_date": "2020-07-27T12:52:01+00:00",
+        "max_date": "2025-10-31T10:25:39+00:00",
+        "osm_surface": "sett",
+        "osm_surface_class": "sett",
+        "osm_smoothness": "bad",
+        "osm_tstamp": "2024-02-28T15:04:09",
+        "surface_match": "differs",
+        "smoothness_match": "differs",
+        "length_m": 16.7,
+        "img_25": "2638223419715425",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=2638223419715425&focus=photo",
+        "img_50": "1356368222772143",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1356368222772143&focus=photo",
+        "img_75": "253035634535496",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=253035634535496&focus=photo",
+        "img_ids": "2638223419715425, 1356368222772143, 253035634535496",
+        "description": "pred asphalt / good (OSM sett / bad, surface differs, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=2638223419715425&focus=photo\n50% https://www.mapillary.com/app/?pKey=1356368222772143&focus=photo\n75% https://www.mapillary.com/app/?pKey=253035634535496&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4293875,
+            52.481332897
+          ],
+          [
+            13.4294112,
+            52.481241397
+          ],
+          [
+            13.4294286,
+            52.481192797
+          ],
+          [
+            13.4294313,
+            52.481185197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1217061910/1",
+      "properties": {
+        "name": "way/1217061910 road",
+        "osm_id": "way/1217061910",
+        "part_id": 1,
+        "road_type": "road",
+        "highway": "tertiary",
+        "osm_name": "Werbellinstraße",
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.748,
+        "conf_score": 0.947,
+        "n_imgs": 95,
+        "min_date": "2015-12-05T09:59:58+00:00",
+        "max_date": "2026-09-10T12:08:40+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 32.0,
+        "img_25": "1243192402809049",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1243192402809049&focus=photo",
+        "img_50": "808949161620331",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=808949161620331&focus=photo",
+        "img_75": "1773874753860267",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1773874753860267&focus=photo",
+        "img_ids": "1243192402809049, 808949161620331, 1773874753860267",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1243192402809049&focus=photo\n50% https://www.mapillary.com/app/?pKey=808949161620331&focus=photo\n75% https://www.mapillary.com/app/?pKey=1773874753860267&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4265944,
+            52.477673097
+          ],
+          [
+            13.4264416,
+            52.477653597
+          ],
+          [
+            13.4263773,
+            52.477645397
+          ],
+          [
+            13.426363507,
+            52.47764366
+          ],
+          [
+            13.42634,
+            52.477640697
+          ],
+          [
+            13.4261682,
+            52.477564997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497676316/1",
+      "properties": {
+        "name": "way/1497676316 cycleway",
+        "osm_id": "way/1497676316",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.772,
+        "conf_score": 0.926,
+        "n_imgs": 48,
+        "min_date": "2016-02-06T12:22:09+00:00",
+        "max_date": "2026-09-10T12:08:16+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 43.0,
+        "img_25": "1890611279011932",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1890611279011932&focus=photo",
+        "img_50": "1081667974247860",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1081667974247860&focus=photo",
+        "img_75": "1164586884014914",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1164586884014914&focus=photo",
+        "img_ids": "1890611279011932, 1081667974247860, 1164586884014914",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1890611279011932&focus=photo\n50% https://www.mapillary.com/app/?pKey=1081667974247860&focus=photo\n75% https://www.mapillary.com/app/?pKey=1164586884014914&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4265028,
+            52.476983297
+          ],
+          [
+            13.426448881,
+            52.477107933
+          ],
+          [
+            13.426394962,
+            52.477232569
+          ],
+          [
+            13.4263683,
+            52.477294197
+          ],
+          [
+            13.426341,
+            52.477357197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497676318/1",
+      "properties": {
+        "name": "way/1497676318 cycleway",
+        "osm_id": "way/1497676318",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.628,
+        "conf_score": 1.0,
+        "n_imgs": 9,
+        "min_date": "2025-06-22T09:37:16+00:00",
+        "max_date": "2026-09-10T12:08:03+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 41.3,
+        "img_25": "1105912618776122",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1105912618776122&focus=photo",
+        "img_50": "1843205993711634",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1843205993711634&focus=photo",
+        "img_75": "1423285833239263",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1423285833239263&focus=photo",
+        "img_ids": "1105912618776122, 1843205993711634, 1423285833239263",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1105912618776122&focus=photo\n50% https://www.mapillary.com/app/?pKey=1843205993711634&focus=photo\n75% https://www.mapillary.com/app/?pKey=1423285833239263&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4266873,
+            52.476557597
+          ],
+          [
+            13.4266355,
+            52.476677097
+          ],
+          [
+            13.4265837,
+            52.476796597
+          ],
+          [
+            13.4265319,
+            52.476916097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497676324/1",
+      "properties": {
+        "name": "way/1497676324 cycleway",
+        "osm_id": "way/1497676324",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.704,
+        "conf_score": 1.0,
+        "n_imgs": 16,
+        "min_date": "2015-12-05T10:00:05+00:00",
+        "max_date": "2026-09-10T12:08:35+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T13:38:36",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 11.3,
+        "img_50": "1583305788726593",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1583305788726593&focus=photo",
+        "img_ids": "1583305788726593",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1583305788726593&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.426341,
+            52.477357197
+          ],
+          [
+            13.426309,
+            52.477431197
+          ],
+          [
+            13.426299,
+            52.477455097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497803707/1",
+      "properties": {
+        "name": "way/1497803707 cycleway",
+        "osm_id": "way/1497803707",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.733,
+        "conf_score": 1.0,
+        "n_imgs": 62,
+        "min_date": "2015-12-05T10:00:54+00:00",
+        "max_date": "2026-09-10T12:07:49+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-06-10T11:13:55",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 46.8,
+        "img_25": "1726836474167434",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1726836474167434&focus=photo",
+        "img_50": "1076351958131202",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1076351958131202&focus=photo",
+        "img_75": "1238931847677741",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1238931847677741&focus=photo",
+        "img_ids": "1726836474167434, 1076351958131202, 1238931847677741",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=1726836474167434&focus=photo\n50% https://www.mapillary.com/app/?pKey=1076351958131202&focus=photo\n75% https://www.mapillary.com/app/?pKey=1238931847677741&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4271008,
+            52.475605797
+          ],
+          [
+            13.427041018,
+            52.475741225
+          ],
+          [
+            13.426981235,
+            52.475876652
+          ],
+          [
+            13.4269312,
+            52.475989997
+          ],
+          [
+            13.4269222,
+            52.476012197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497803708/1",
+      "properties": {
+        "name": "way/1497803708 cycleway",
+        "osm_id": "way/1497803708",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "intermediate",
+        "quali_pred": 2.567,
+        "conf_score": 0.667,
+        "n_imgs": 3,
+        "min_date": "2024-03-03T11:58:22+00:00",
+        "max_date": "2026-09-10T12:07:38+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 18.0,
+        "img_25": "1098448429502541",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1098448429502541&focus=photo",
+        "img_50": "1114668049559682",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1114668049559682&focus=photo",
+        "img_ids": "1098448429502541, 1114668049559682",
+        "description": "pred asphalt / intermediate (OSM asphalt / good, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1098448429502541&focus=photo\n50% https://www.mapillary.com/app/?pKey=1114668049559682&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.427172,
+            52.475449897
+          ],
+          [
+            13.4271656,
+            52.475464097
+          ],
+          [
+            13.427136,
+            52.475528697
+          ],
+          [
+            13.4271008,
+            52.475605797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497803709/1",
+      "properties": {
+        "name": "way/1497803709 cycleway",
+        "osm_id": "way/1497803709",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 1.979,
+        "conf_score": 0.964,
+        "n_imgs": 28,
+        "min_date": "2015-12-05T10:01:08+00:00",
+        "max_date": "2026-09-10T12:07:23+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:23:21",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 13.7,
+        "img_50": "1871686960659140",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1871686960659140&focus=photo",
+        "img_ids": "1871686960659140",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n50% https://www.mapillary.com/app/?pKey=1871686960659140&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4272908,
+            52.475124597
+          ],
+          [
+            13.4272518,
+            52.475202797
+          ],
+          [
+            13.4272322,
+            52.475242097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497803712/1",
+      "properties": {
+        "name": "way/1497803712 cycleway",
+        "osm_id": "way/1497803712",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "good",
+        "quali_pred": 2.134,
+        "conf_score": 1.0,
+        "n_imgs": 11,
+        "min_date": "2015-12-05T10:01:04+00:00",
+        "max_date": "2026-09-10T12:07:29+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "same",
+        "length_m": 23.6,
+        "img_25": "538175067175360",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=538175067175360&focus=photo",
+        "img_50": "1071754427372825",
+        "img_50_url": "https://www.mapillary.com/app/?pKey=1071754427372825&focus=photo",
+        "img_75": "1071359591524663",
+        "img_75_url": "https://www.mapillary.com/app/?pKey=1071359591524663&focus=photo",
+        "img_ids": "538175067175360, 1071754427372825, 1071359591524663",
+        "description": "pred asphalt / good (OSM asphalt / good, surface same, smoothness same)\n25% https://www.mapillary.com/app/?pKey=538175067175360&focus=photo\n50% https://www.mapillary.com/app/?pKey=1071754427372825&focus=photo\n75% https://www.mapillary.com/app/?pKey=1071359591524663&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4272322,
+            52.475242097
+          ],
+          [
+            13.4272159,
+            52.475274197
+          ],
+          [
+            13.4272094,
+            52.475293097
+          ],
+          [
+            13.4272072,
+            52.475309097
+          ],
+          [
+            13.42720057,
+            52.475345752
+          ],
+          [
+            13.4271898,
+            52.475405297
+          ],
+          [
+            13.4271851,
+            52.475420997
+          ],
+          [
+            13.427172,
+            52.475449897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497803729/1",
+      "properties": {
+        "name": "way/1497803729 cycleway",
+        "osm_id": "way/1497803729",
+        "part_id": 1,
+        "road_type": "cycleway",
+        "highway": "cycleway",
+        "osm_name": null,
+        "pred_surface": "asphalt",
+        "pred_smoothness": "excellent",
+        "quali_pred": 1.45,
+        "conf_score": 0.333,
+        "n_imgs": 3,
+        "min_date": "2026-07-22T09:41:26+00:00",
+        "max_date": "2026-07-22T09:41:26+00:00",
+        "osm_surface": "asphalt",
+        "osm_surface_class": "asphalt",
+        "osm_smoothness": "good",
+        "osm_tstamp": "2026-04-08T23:20:08",
+        "surface_match": "same",
+        "smoothness_match": "differs",
+        "length_m": 17.6,
+        "img_25": "1433706638592684",
+        "img_25_url": "https://www.mapillary.com/app/?pKey=1433706638592684&focus=photo",
+        "img_ids": "1433706638592684",
+        "description": "pred asphalt / excellent (OSM asphalt / good, surface same, smoothness differs)\n25% https://www.mapillary.com/app/?pKey=1433706638592684&focus=photo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4270718,
+            52.475248297
+          ],
+          [
+            13.4271073,
+            52.475177297
+          ],
+          [
+            13.4271472,
+            52.475097197
+          ]
+        ]
+      }
+    }
+  ]
+}

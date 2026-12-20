@@ -1,0 +1,50 @@
+{
+  "name": "nk_full",
+  "run": "compare",
+  "selection": "all",
+  "passes": [
+    {
+      "requested": 7619,
+      "cached": 6142,
+      "classified": 1475,
+      "failed": 2,
+      "pass": 1,
+      "seconds": 951.5
+    }
+  ],
+  "metadata_seconds": 7.6,
+  "metadata_bytes": 8237729,
+  "images_in_box": 17415,
+  "images_near_lines": 9282,
+  "images_removed_low_quality": 204,
+  "details_seconds": 7.0,
+  "details_bytes": 0,
+  "panos_matched_to_lines": 2375,
+  "images_matched_to_lines": 7619,
+  "lines": 89,
+  "total_seconds": 975.4,
+  "image_bytes": 442593528,
+  "ratings": {
+    "bike_lane": {
+      "expected": 43,
+      "rated": 39
+    },
+    "cycleway": {
+      "expected": 21,
+      "rated": 13
+    },
+    "footway": {
+      "expected": 2,
+      "rated": 2
+    },
+    "path": {
+      "expected": 3,
+      "rated": 3
+    },
+    "road": {
+      "expected": 44,
+      "rated": 38
+    }
+  },
+  "images_classified": 7617
+}

@@ -1,0 +1,41 @@
+{
+  "name": "neukoelln_thin",
+  "run": "dryrun",
+  "selection": "thin",
+  "passes": [
+    {
+      "pass": 1,
+      "requested": 5169
+    }
+  ],
+  "metadata_seconds": 111.9,
+  "metadata_bytes": 47261025,
+  "images_in_box": 509464,
+  "images_matched_to_lines": 239208,
+  "lines": 1505,
+  "total_seconds": 367.9,
+  "image_bytes": 0,
+  "ratings": {
+    "bike_lane": {
+      "expected": 638,
+      "rated": 0
+    },
+    "cycleway": {
+      "expected": 496,
+      "rated": 0
+    },
+    "footway": {
+      "expected": 168,
+      "rated": 0
+    },
+    "path": {
+      "expected": 142,
+      "rated": 0
+    },
+    "road": {
+      "expected": 730,
+      "rated": 0
+    }
+  },
+  "images_classified": 0
+}

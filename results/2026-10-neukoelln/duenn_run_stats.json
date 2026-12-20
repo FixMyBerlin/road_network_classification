@@ -1,0 +1,122 @@
+{
+  "name": "nk_thin",
+  "run": "compare",
+  "selection": "thin",
+  "passes": [
+    {
+      "requested": 0,
+      "cached": 0,
+      "classified": 0,
+      "failed": 0,
+      "pass": 1,
+      "seconds": 0.7
+    },
+    {
+      "requested": 71,
+      "cached": 20,
+      "classified": 51,
+      "failed": 0,
+      "pass": 2,
+      "seconds": 36.4
+    },
+    {
+      "requested": 176,
+      "cached": 58,
+      "classified": 118,
+      "failed": 0,
+      "pass": 3,
+      "seconds": 63.4
+    },
+    {
+      "requested": 370,
+      "cached": 166,
+      "classified": 204,
+      "failed": 0,
+      "pass": 4,
+      "seconds": 115.4
+    },
+    {
+      "requested": 276,
+      "cached": 170,
+      "classified": 106,
+      "failed": 0,
+      "pass": 5,
+      "seconds": 58.3
+    },
+    {
+      "requested": 242,
+      "cached": 164,
+      "classified": 78,
+      "failed": 0,
+      "pass": 6,
+      "seconds": 38.4
+    },
+    {
+      "requested": 187,
+      "cached": 129,
+      "classified": 58,
+      "failed": 0,
+      "pass": 7,
+      "seconds": 31.2
+    },
+    {
+      "requested": 139,
+      "cached": 97,
+      "classified": 42,
+      "failed": 0,
+      "pass": 8,
+      "seconds": 31.3
+    },
+    {
+      "requested": 87,
+      "cached": 66,
+      "classified": 21,
+      "failed": 0,
+      "pass": 9,
+      "seconds": 16.3
+    },
+    {
+      "requested": 85,
+      "cached": 59,
+      "classified": 26,
+      "failed": 0,
+      "pass": 10,
+      "seconds": 14.9
+    }
+  ],
+  "metadata_seconds": 7.7,
+  "metadata_bytes": 8237729,
+  "images_in_box": 17415,
+  "images_near_lines": 9282,
+  "images_removed_low_quality": 204,
+  "details_seconds": 8.0,
+  "details_bytes": 0,
+  "panos_matched_to_lines": 2375,
+  "images_matched_to_lines": 7619,
+  "lines": 89,
+  "total_seconds": 469.9,
+  "image_bytes": 212291422,
+  "ratings": {
+    "bike_lane": {
+      "expected": 43,
+      "rated": 39
+    },
+    "cycleway": {
+      "expected": 21,
+      "rated": 10
+    },
+    "footway": {
+      "expected": 2,
+      "rated": 2
+    },
+    "path": {
+      "expected": 3,
+      "rated": 3
+    },
+    "road": {
+      "expected": 44,
+      "rated": 38
+    }
+  },
+  "images_classified": 2194
+}
